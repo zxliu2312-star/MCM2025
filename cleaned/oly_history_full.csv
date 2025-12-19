@@ -1,0 +1,1436 @@
+Year,Standard_NOC,Host_City,Host_Country,Is_Host,Gold,Silver,Bronze,Total_Medals,Total_Events_Year
+1896,United States,Athens,Greece,False,11,7,2,20,167.0
+1896,Greece,Athens,Greece,False,10,18,19,47,167.0
+1896,Germany,Athens,Greece,False,6,5,2,13,167.0
+1896,France,Athens,Greece,False,5,4,2,11,167.0
+1896,Great Britain,Athens,Greece,False,2,3,2,7,167.0
+1896,Hungary,Athens,Greece,False,2,1,3,6,167.0
+1896,Austria,Athens,Greece,False,2,1,2,5,167.0
+1896,Australia,Athens,Greece,False,2,0,0,2,167.0
+1896,Denmark,Athens,Greece,False,1,2,3,6,167.0
+1896,Switzerland,Athens,Greece,False,1,2,0,3,167.0
+1896,Mixed team,Athens,Greece,False,1,0,1,2,167.0
+1900,France,Paris,France,False,27,39,37,103,236.0
+1900,United States,Paris,France,False,19,14,15,48,236.0
+1900,Great Britain,Paris,France,False,15,7,9,31,236.0
+1900,Mixed team,Paris,France,False,8,5,6,19,236.0
+1900,Belgium,Paris,France,False,6,7,4,17,236.0
+1900,Switzerland,Paris,France,False,6,2,1,9,236.0
+1900,Germany,Paris,France,False,4,3,2,9,236.0
+1900,Italy,Paris,France,False,3,2,0,5,236.0
+1900,Australia,Paris,France,False,2,0,3,5,236.0
+1900,Denmark,Paris,France,False,1,3,2,6,236.0
+1900,Hungary,Paris,France,False,1,2,2,5,236.0
+1900,Cuba,Paris,France,False,1,1,0,2,236.0
+1900,Canada,Paris,France,False,1,0,1,2,236.0
+1900,Spain,Paris,France,False,1,0,0,1,236.0
+1900,Luxembourg,Paris,France,False,1,0,0,1,236.0
+1900,Austria,Paris,France,False,0,3,3,6,236.0
+1900,Norway,Paris,France,False,0,2,3,5,236.0
+1900,Netherlands,Paris,France,False,0,2,3,5,236.0
+1900,India,Paris,France,False,0,2,0,2,236.0
+1900,Bohemia,Paris,France,False,0,1,1,2,236.0
+1900,Sweden,Paris,France,False,0,0,1,1,236.0
+1904,United States,St. Louis,United States,False,76,78,77,231,224.0
+1904,Germany,St. Louis,United States,False,4,5,6,15,224.0
+1904,Canada,St. Louis,United States,False,4,1,1,6,224.0
+1904,Cuba,St. Louis,United States,False,3,0,0,3,224.0
+1904,Hungary,St. Louis,United States,False,2,1,1,4,224.0
+1904,Mixed team,St. Louis,United States,False,2,1,1,4,224.0
+1904,Norway,St. Louis,United States,False,2,0,0,2,224.0
+1904,Austria,St. Louis,United States,False,1,1,1,3,224.0
+1904,Great Britain,St. Louis,United States,False,1,1,0,2,224.0
+1904,Switzerland,St. Louis,United States,False,1,0,2,3,224.0
+1904,Greece,St. Louis,United States,False,1,0,1,2,224.0
+1904,Australia,St. Louis,United States,False,0,3,1,4,224.0
+1904,France,St. Louis,United States,False,0,1,0,1,224.0
+1908,Great Britain,London,Great Britain,False,56,51,39,146,267.0
+1908,United States,London,Great Britain,False,23,12,12,47,267.0
+1908,Sweden,London,Great Britain,False,8,6,11,25,267.0
+1908,France,London,Great Britain,False,5,5,9,19,267.0
+1908,Germany,London,Great Britain,False,3,5,5,13,267.0
+1908,Hungary,London,Great Britain,False,3,4,2,9,267.0
+1908,Canada,London,Great Britain,False,3,3,10,16,267.0
+1908,Norway,London,Great Britain,False,2,3,3,8,267.0
+1908,Italy,London,Great Britain,False,2,2,0,4,267.0
+1908,Belgium,London,Great Britain,False,1,5,2,8,267.0
+1908,Australasia,London,Great Britain,False,1,2,2,5,267.0
+1908,Russian Empire,London,Great Britain,False,1,2,0,3,267.0
+1908,Finland,London,Great Britain,False,1,1,3,5,267.0
+1908,South Africa,London,Great Britain,False,1,1,0,2,267.0
+1908,Greece,London,Great Britain,False,0,3,1,4,267.0
+1908,Denmark,London,Great Britain,False,0,2,3,5,267.0
+1908,Bohemia,London,Great Britain,False,0,0,2,2,267.0
+1908,Netherlands,London,Great Britain,False,0,0,2,2,267.0
+1908,Austria,London,Great Britain,False,0,0,1,1,267.0
+1912,United States,Stockholm,Sweden,False,26,19,19,64,236.0
+1912,Sweden,Stockholm,Sweden,False,23,25,17,65,236.0
+1912,Great Britain,Stockholm,Sweden,False,10,15,16,41,236.0
+1912,Finland,Stockholm,Sweden,False,9,8,9,26,236.0
+1912,France,Stockholm,Sweden,False,7,4,3,14,236.0
+1912,Germany,Stockholm,Sweden,False,5,13,7,25,236.0
+1912,South Africa,Stockholm,Sweden,False,4,2,0,6,236.0
+1912,Norway,Stockholm,Sweden,False,3,2,5,10,236.0
+1912,Canada,Stockholm,Sweden,False,3,2,3,8,236.0
+1912,Hungary,Stockholm,Sweden,False,3,2,3,8,236.0
+1912,Italy,Stockholm,Sweden,False,3,1,2,6,236.0
+1912,Australasia,Stockholm,Sweden,False,2,2,3,7,236.0
+1912,Belgium,Stockholm,Sweden,False,2,1,3,6,236.0
+1912,Denmark,Stockholm,Sweden,False,1,6,5,12,236.0
+1912,Greece,Stockholm,Sweden,False,1,0,1,2,236.0
+1912,Russian Empire,Stockholm,Sweden,False,0,2,3,5,236.0
+1912,Austria,Stockholm,Sweden,False,0,2,2,4,236.0
+1912,Netherlands,Stockholm,Sweden,False,0,0,3,3,236.0
+1920,United States,Antwerp,Belgium,False,41,27,27,95,363.0
+1920,Sweden,Antwerp,Belgium,False,19,20,25,64,363.0
+1920,Finland,Antwerp,Belgium,False,15,10,9,34,363.0
+1920,Great Britain,Antwerp,Belgium,False,14,15,13,42,363.0
+1920,Belgium,Antwerp,Belgium,False,14,11,11,36,363.0
+1920,Norway,Antwerp,Belgium,False,13,9,9,31,363.0
+1920,Italy,Antwerp,Belgium,False,13,5,5,23,363.0
+1920,France,Antwerp,Belgium,False,9,19,13,41,363.0
+1920,Netherlands,Antwerp,Belgium,False,4,2,5,11,363.0
+1920,Denmark,Antwerp,Belgium,False,3,9,1,13,363.0
+1920,South Africa,Antwerp,Belgium,False,3,4,3,10,363.0
+1920,Canada,Antwerp,Belgium,False,3,3,3,9,363.0
+1920,Switzerland,Antwerp,Belgium,False,2,2,7,11,363.0
+1920,Estonia,Antwerp,Belgium,False,1,2,0,3,363.0
+1920,Brazil,Antwerp,Belgium,False,1,1,1,3,363.0
+1920,Australia,Antwerp,Belgium,False,0,2,1,3,363.0
+1920,Japan,Antwerp,Belgium,False,0,2,0,2,363.0
+1920,Spain,Antwerp,Belgium,False,0,2,0,2,363.0
+1920,Greece,Antwerp,Belgium,False,0,1,0,1,363.0
+1920,Luxembourg,Antwerp,Belgium,False,0,1,0,1,363.0
+1920,Czechoslovakia,Antwerp,Belgium,False,0,0,2,2,363.0
+1920,New Zealand,Antwerp,Belgium,False,0,0,1,1,363.0
+1924,United States,Paris,France,False,45,27,27,99,392.0
+1924,Finland,Paris,France,False,14,13,10,37,392.0
+1924,France,Paris,France,False,13,15,10,38,392.0
+1924,Great Britain,Paris,France,False,9,13,12,34,392.0
+1924,Italy,Paris,France,False,8,3,5,16,392.0
+1924,Switzerland,Paris,France,False,7,8,10,25,392.0
+1924,Norway,Paris,France,False,5,2,3,10,392.0
+1924,Sweden,Paris,France,False,4,13,12,29,392.0
+1924,Netherlands,Paris,France,False,4,1,5,10,392.0
+1924,Belgium,Paris,France,False,3,7,3,13,392.0
+1924,Australia,Paris,France,False,3,1,2,6,392.0
+1924,Denmark,Paris,France,False,2,5,2,9,392.0
+1924,Hungary,Paris,France,False,2,3,4,9,392.0
+1924,Yugoslavia,Paris,France,False,2,0,0,2,392.0
+1924,Czechoslovakia,Paris,France,False,1,4,5,10,392.0
+1924,Argentina,Paris,France,False,1,3,2,6,392.0
+1924,Estonia,Paris,France,False,1,1,4,6,392.0
+1924,South Africa,Paris,France,False,1,1,1,3,392.0
+1924,Uruguay,Paris,France,False,1,0,0,1,392.0
+1924,Austria,Paris,France,False,0,3,1,4,392.0
+1924,Canada,Paris,France,False,0,3,1,4,392.0
+1924,Poland,Paris,France,False,0,1,1,2,392.0
+1924,Haiti,Paris,France,False,0,0,1,1,392.0
+1924,Japan,Paris,France,False,0,0,1,1,392.0
+1924,New Zealand,Paris,France,False,0,0,1,1,392.0
+1924,Portugal,Paris,France,False,0,0,1,1,392.0
+1924,Romania,Paris,France,False,0,0,1,1,392.0
+1928,United States,Amsterdam,Netherlands,False,22,18,16,56,252.0
+1928,Germany,Amsterdam,Netherlands,False,10,7,14,31,252.0
+1928,Finland,Amsterdam,Netherlands,False,8,8,9,25,252.0
+1928,Sweden,Amsterdam,Netherlands,False,7,6,12,25,252.0
+1928,Italy,Amsterdam,Netherlands,False,7,5,7,19,252.0
+1928,Switzerland,Amsterdam,Netherlands,False,7,4,4,15,252.0
+1928,France,Amsterdam,Netherlands,False,6,10,5,21,252.0
+1928,Netherlands,Amsterdam,Netherlands,False,6,9,4,19,252.0
+1928,Hungary,Amsterdam,Netherlands,False,4,5,0,9,252.0
+1928,Canada,Amsterdam,Netherlands,False,4,4,7,15,252.0
+1928,Great Britain,Amsterdam,Netherlands,False,3,10,7,20,252.0
+1928,Argentina,Amsterdam,Netherlands,False,3,3,1,7,252.0
+1928,Denmark,Amsterdam,Netherlands,False,3,1,2,6,252.0
+1928,Czechoslovakia,Amsterdam,Netherlands,False,2,5,2,9,252.0
+1928,Japan,Amsterdam,Netherlands,False,2,2,1,5,252.0
+1928,Estonia,Amsterdam,Netherlands,False,2,1,2,5,252.0
+1928,Egypt,Amsterdam,Netherlands,False,2,1,1,4,252.0
+1928,Austria,Amsterdam,Netherlands,False,2,0,1,3,252.0
+1928,Australia,Amsterdam,Netherlands,False,1,2,1,4,252.0
+1928,Norway,Amsterdam,Netherlands,False,1,2,1,4,252.0
+1928,Poland,Amsterdam,Netherlands,False,1,1,3,5,252.0
+1928,Yugoslavia,Amsterdam,Netherlands,False,1,1,3,5,252.0
+1928,South Africa,Amsterdam,Netherlands,False,1,0,2,3,252.0
+1928,India,Amsterdam,Netherlands,False,1,0,0,1,252.0
+1928,Ireland,Amsterdam,Netherlands,False,1,0,0,1,252.0
+1928,New Zealand,Amsterdam,Netherlands,False,1,0,0,1,252.0
+1928,Spain,Amsterdam,Netherlands,False,1,0,0,1,252.0
+1928,Uruguay,Amsterdam,Netherlands,False,1,0,0,1,252.0
+1928,Belgium,Amsterdam,Netherlands,False,0,1,2,3,252.0
+1928,Chile,Amsterdam,Netherlands,False,0,1,0,1,252.0
+1928,Haiti,Amsterdam,Netherlands,False,0,1,0,1,252.0
+1928,Philippines,Amsterdam,Netherlands,False,0,0,1,1,252.0
+1928,Portugal,Amsterdam,Netherlands,False,0,0,1,1,252.0
+1932,United States,Los Angeles,United States,False,44,36,30,110,268.0
+1932,Italy,Los Angeles,United States,False,12,12,12,36,268.0
+1932,France,Los Angeles,United States,False,11,5,4,20,268.0
+1932,Sweden,Los Angeles,United States,False,10,5,9,24,268.0
+1932,Japan,Los Angeles,United States,False,7,7,4,18,268.0
+1932,Hungary,Los Angeles,United States,False,6,5,5,16,268.0
+1932,Germany,Los Angeles,United States,False,5,12,7,24,268.0
+1932,Finland,Los Angeles,United States,False,5,8,12,25,268.0
+1932,Great Britain,Los Angeles,United States,False,5,7,5,17,268.0
+1932,Poland,Los Angeles,United States,False,3,2,4,9,268.0
+1932,Australia,Los Angeles,United States,False,3,1,1,5,268.0
+1932,Argentina,Los Angeles,United States,False,3,1,0,4,268.0
+1932,Canada,Los Angeles,United States,False,2,5,9,16,268.0
+1932,Netherlands,Los Angeles,United States,False,2,5,1,8,268.0
+1932,South Africa,Los Angeles,United States,False,2,0,3,5,268.0
+1932,Ireland,Los Angeles,United States,False,2,0,0,2,268.0
+1932,Czechoslovakia,Los Angeles,United States,False,1,3,2,6,268.0
+1932,Austria,Los Angeles,United States,False,1,1,3,5,268.0
+1932,India,Los Angeles,United States,False,1,0,0,1,268.0
+1932,Denmark,Los Angeles,United States,False,0,5,3,8,268.0
+1932,Mexico,Los Angeles,United States,False,0,2,0,2,268.0
+1932,Latvia,Los Angeles,United States,False,0,1,0,1,268.0
+1932,New Zealand,Los Angeles,United States,False,0,1,0,1,268.0
+1932,Switzerland,Los Angeles,United States,False,0,1,0,1,268.0
+1932,Philippines,Los Angeles,United States,False,0,0,3,3,268.0
+1932,Belgium,Los Angeles,United States,False,0,0,1,1,268.0
+1932,Spain,Los Angeles,United States,False,0,0,1,1,268.0
+1932,Uruguay,Los Angeles,United States,False,0,0,1,1,268.0
+1936,Germany,Berlin,Germany,False,38,31,32,101,302.0
+1936,United States,Berlin,Germany,False,24,21,12,57,302.0
+1936,Hungary,Berlin,Germany,False,10,1,5,16,302.0
+1936,Italy,Berlin,Germany,False,9,13,5,27,302.0
+1936,Finland,Berlin,Germany,False,8,6,6,20,302.0
+1936,France,Berlin,Germany,False,7,6,6,19,302.0
+1936,Sweden,Berlin,Germany,False,6,5,10,21,302.0
+1936,Japan,Berlin,Germany,False,6,4,10,20,302.0
+1936,Netherlands,Berlin,Germany,False,6,4,7,17,302.0
+1936,Austria,Berlin,Germany,False,5,7,5,17,302.0
+1936,Switzerland,Berlin,Germany,False,4,9,5,18,302.0
+1936,Great Britain,Berlin,Germany,False,4,7,3,14,302.0
+1936,Czechoslovakia,Berlin,Germany,False,3,5,1,9,302.0
+1936,Argentina,Berlin,Germany,False,2,2,3,7,302.0
+1936,Estonia,Berlin,Germany,False,2,2,3,7,302.0
+1936,Egypt,Berlin,Germany,False,2,1,2,5,302.0
+1936,Canada,Berlin,Germany,False,1,3,5,9,302.0
+1936,Norway,Berlin,Germany,False,1,3,2,6,302.0
+1936,Turkey,Berlin,Germany,False,1,0,1,2,302.0
+1936,India,Berlin,Germany,False,1,0,0,1,302.0
+1936,New Zealand,Berlin,Germany,False,1,0,0,1,302.0
+1936,Poland,Berlin,Germany,False,0,4,5,9,302.0
+1936,Denmark,Berlin,Germany,False,0,2,3,5,302.0
+1936,Latvia,Berlin,Germany,False,0,1,1,2,302.0
+1936,Romania,Berlin,Germany,False,0,1,0,1,302.0
+1936,South Africa,Berlin,Germany,False,0,1,0,1,302.0
+1936,Yugoslavia,Berlin,Germany,False,0,1,0,1,302.0
+1936,Belgium,Berlin,Germany,False,0,0,3,3,302.0
+1936,Mexico,Berlin,Germany,False,0,0,3,3,302.0
+1936,Australia,Berlin,Germany,False,0,0,1,1,302.0
+1936,Philippines,Berlin,Germany,False,0,0,1,1,302.0
+1936,Portugal,Berlin,Germany,False,0,0,1,1,302.0
+1948,United States,London,Great Britain,False,38,27,19,84,312.0
+1948,Sweden,London,Great Britain,False,16,11,17,44,312.0
+1948,France,London,Great Britain,False,10,6,13,29,312.0
+1948,Hungary,London,Great Britain,False,10,5,12,27,312.0
+1948,Italy,London,Great Britain,False,8,11,8,27,312.0
+1948,Finland,London,Great Britain,False,8,7,5,20,312.0
+1948,Turkey,London,Great Britain,False,6,4,2,12,312.0
+1948,Czechoslovakia,London,Great Britain,False,6,2,3,11,312.0
+1948,Switzerland,London,Great Britain,False,5,10,5,20,312.0
+1948,Denmark,London,Great Britain,False,5,7,8,20,312.0
+1948,Netherlands,London,Great Britain,False,5,2,9,16,312.0
+1948,Great Britain,London,Great Britain,False,3,14,6,23,312.0
+1948,Argentina,London,Great Britain,False,3,3,1,7,312.0
+1948,Australia,London,Great Britain,False,2,6,5,13,312.0
+1948,Belgium,London,Great Britain,False,2,2,3,7,312.0
+1948,Egypt,London,Great Britain,False,2,2,1,5,312.0
+1948,Mexico,London,Great Britain,False,2,1,2,5,312.0
+1948,South Africa,London,Great Britain,False,2,1,1,4,312.0
+1948,Norway,London,Great Britain,False,1,3,3,7,312.0
+1948,Jamaica,London,Great Britain,False,1,2,0,3,312.0
+1948,Austria,London,Great Britain,False,1,0,3,4,312.0
+1948,India,London,Great Britain,False,1,0,0,1,312.0
+1948,Peru,London,Great Britain,False,1,0,0,1,312.0
+1948,Yugoslavia,London,Great Britain,False,0,2,0,2,312.0
+1948,Canada,London,Great Britain,False,0,1,2,3,312.0
+1948,Portugal,London,Great Britain,False,0,1,1,2,312.0
+1948,Uruguay,London,Great Britain,False,0,1,1,2,312.0
+1948,Ceylon,London,Great Britain,False,0,1,0,1,312.0
+1948,Cuba,London,Great Britain,False,0,1,0,1,312.0
+1948,Spain,London,Great Britain,False,0,1,0,1,312.0
+1948,Trinidad and Tobago,London,Great Britain,False,0,1,0,1,312.0
+1948,Panama,London,Great Britain,False,0,0,2,2,312.0
+1948,South Korea,London,Great Britain,False,0,0,2,2,312.0
+1948,Brazil,London,Great Britain,False,0,0,1,1,312.0
+1948,Iran,London,Great Britain,False,0,0,1,1,312.0
+1948,Poland,London,Great Britain,False,0,0,1,1,312.0
+1948,Puerto Rico,London,Great Britain,False,0,0,1,1,312.0
+1952,United States,Helsinki,Finland,False,40,19,17,76,338.0
+1952,Soviet Union,Helsinki,Finland,False,22,30,19,71,338.0
+1952,Hungary,Helsinki,Finland,False,16,10,16,42,338.0
+1952,Sweden,Helsinki,Finland,False,12,13,10,35,338.0
+1952,Italy,Helsinki,Finland,False,8,9,4,21,338.0
+1952,Czechoslovakia,Helsinki,Finland,False,7,3,3,13,338.0
+1952,France,Helsinki,Finland,False,6,6,6,18,338.0
+1952,Finland,Helsinki,Finland,False,6,3,13,22,338.0
+1952,Australia,Helsinki,Finland,False,6,2,3,11,338.0
+1952,Norway,Helsinki,Finland,False,3,2,0,5,338.0
+1952,Switzerland,Helsinki,Finland,False,2,6,6,14,338.0
+1952,South Africa,Helsinki,Finland,False,2,4,4,10,338.0
+1952,Jamaica,Helsinki,Finland,False,2,3,0,5,338.0
+1952,Belgium,Helsinki,Finland,False,2,2,0,4,338.0
+1952,Denmark,Helsinki,Finland,False,2,1,3,6,338.0
+1952,Turkey,Helsinki,Finland,False,2,0,1,3,338.0
+1952,Japan,Helsinki,Finland,False,1,6,2,9,338.0
+1952,Great Britain,Helsinki,Finland,False,1,2,8,11,338.0
+1952,Argentina,Helsinki,Finland,False,1,2,2,5,338.0
+1952,Poland,Helsinki,Finland,False,1,2,1,4,338.0
+1952,Canada,Helsinki,Finland,False,1,2,0,3,338.0
+1952,Yugoslavia,Helsinki,Finland,False,1,2,0,3,338.0
+1952,Romania,Helsinki,Finland,False,1,1,2,4,338.0
+1952,Brazil,Helsinki,Finland,False,1,0,2,3,338.0
+1952,New Zealand,Helsinki,Finland,False,1,0,2,3,338.0
+1952,India,Helsinki,Finland,False,1,0,1,2,338.0
+1952,Luxembourg,Helsinki,Finland,False,1,0,0,1,338.0
+1952,Germany,Helsinki,Finland,False,0,7,17,24,338.0
+1952,Netherlands,Helsinki,Finland,False,0,5,0,5,338.0
+1952,Iran,Helsinki,Finland,False,0,3,4,7,338.0
+1952,Chile,Helsinki,Finland,False,0,2,0,2,338.0
+1952,Austria,Helsinki,Finland,False,0,1,1,2,338.0
+1952,Lebanon,Helsinki,Finland,False,0,1,1,2,338.0
+1952,Ireland,Helsinki,Finland,False,0,1,0,1,338.0
+1952,Mexico,Helsinki,Finland,False,0,1,0,1,338.0
+1952,Spain,Helsinki,Finland,False,0,1,0,1,338.0
+1952,South Korea,Helsinki,Finland,False,0,0,2,2,338.0
+1952,Trinidad and Tobago,Helsinki,Finland,False,0,0,2,2,338.0
+1952,Uruguay,Helsinki,Finland,False,0,0,2,2,338.0
+1952,Bulgaria,Helsinki,Finland,False,0,0,1,1,338.0
+1952,Egypt,Helsinki,Finland,False,0,0,1,1,338.0
+1952,Portugal,Helsinki,Finland,False,0,0,1,1,338.0
+1952,Venezuela,Helsinki,Finland,False,0,0,1,1,338.0
+1956,Soviet Union,Melbourne,Australia,False,37,29,32,98,342.0
+1956,United States,Melbourne,Australia,False,32,25,17,74,342.0
+1956,Australia,Melbourne,Australia,False,13,8,14,35,342.0
+1956,Hungary,Melbourne,Australia,False,9,10,7,26,342.0
+1956,Italy,Melbourne,Australia,False,8,8,9,25,342.0
+1956,Sweden,Melbourne,Australia,False,8,5,6,19,342.0
+1956,United Team of Germany,Melbourne,Australia,False,6,13,7,26,342.0
+1956,Great Britain,Melbourne,Australia,False,6,7,11,24,342.0
+1956,Romania,Melbourne,Australia,False,5,3,5,13,342.0
+1956,Japan,Melbourne,Australia,False,4,10,5,19,342.0
+1956,France,Melbourne,Australia,False,4,4,6,14,342.0
+1956,Turkey,Melbourne,Australia,False,3,2,2,7,342.0
+1956,Finland,Melbourne,Australia,False,3,1,11,15,342.0
+1956,Iran,Melbourne,Australia,False,2,2,1,5,342.0
+1956,Canada,Melbourne,Australia,False,2,1,3,6,342.0
+1956,New Zealand,Melbourne,Australia,False,2,0,0,2,342.0
+1956,Poland,Melbourne,Australia,False,1,4,4,9,342.0
+1956,Czechoslovakia,Melbourne,Australia,False,1,4,1,6,342.0
+1956,Bulgaria,Melbourne,Australia,False,1,3,1,5,342.0
+1956,Denmark,Melbourne,Australia,False,1,2,1,4,342.0
+1956,Ireland,Melbourne,Australia,False,1,1,3,5,342.0
+1956,Norway,Melbourne,Australia,False,1,0,2,3,342.0
+1956,Mexico,Melbourne,Australia,False,1,0,1,2,342.0
+1956,Brazil,Melbourne,Australia,False,1,0,0,1,342.0
+1956,India,Melbourne,Australia,False,1,0,0,1,342.0
+1956,Yugoslavia,Melbourne,Australia,False,0,3,0,3,342.0
+1956,Chile,Melbourne,Australia,False,0,2,2,4,342.0
+1956,Belgium,Melbourne,Australia,False,0,2,0,2,342.0
+1956,Argentina,Melbourne,Australia,False,0,1,1,2,342.0
+1956,South Korea,Melbourne,Australia,False,0,1,1,2,342.0
+1956,Iceland,Melbourne,Australia,False,0,1,0,1,342.0
+1956,Pakistan,Melbourne,Australia,False,0,1,0,1,342.0
+1956,South Africa,Melbourne,Australia,False,0,0,4,4,342.0
+1956,Austria,Melbourne,Australia,False,0,0,2,2,342.0
+1956,Bahamas,Melbourne,Australia,False,0,0,1,1,342.0
+1956,Greece,Melbourne,Australia,False,0,0,1,1,342.0
+1956,Switzerland,Melbourne,Australia,False,0,0,1,1,342.0
+1956,Uruguay,Melbourne,Australia,False,0,0,1,1,342.0
+1960,Soviet Union,Rome,Italy,False,43,29,31,103,340.0
+1960,United States,Rome,Italy,False,34,21,16,71,340.0
+1960,Italy,Rome,Italy,False,13,10,13,36,340.0
+1960,United Team of Germany,Rome,Italy,False,12,19,11,42,340.0
+1960,Australia,Rome,Italy,False,8,8,6,22,340.0
+1960,Turkey,Rome,Italy,False,7,2,0,9,340.0
+1960,Hungary,Rome,Italy,False,6,8,7,21,340.0
+1960,Japan,Rome,Italy,False,4,7,7,18,340.0
+1960,Poland,Rome,Italy,False,4,6,11,21,340.0
+1960,Czechoslovakia,Rome,Italy,False,3,2,3,8,340.0
+1960,Romania,Rome,Italy,False,3,1,6,10,340.0
+1960,Great Britain,Rome,Italy,False,2,6,12,20,340.0
+1960,Denmark,Rome,Italy,False,2,3,1,6,340.0
+1960,New Zealand,Rome,Italy,False,2,0,1,3,340.0
+1960,Bulgaria,Rome,Italy,False,1,3,3,7,340.0
+1960,Sweden,Rome,Italy,False,1,2,3,6,340.0
+1960,Finland,Rome,Italy,False,1,1,3,5,340.0
+1960,Austria,Rome,Italy,False,1,1,0,2,340.0
+1960,Yugoslavia,Rome,Italy,False,1,1,0,2,340.0
+1960,Pakistan,Rome,Italy,False,1,0,1,2,340.0
+1960,Ethiopia,Rome,Italy,False,1,0,0,1,340.0
+1960,Greece,Rome,Italy,False,1,0,0,1,340.0
+1960,Norway,Rome,Italy,False,1,0,0,1,340.0
+1960,Switzerland,Rome,Italy,False,0,3,3,6,340.0
+1960,France,Rome,Italy,False,0,2,3,5,340.0
+1960,Belgium,Rome,Italy,False,0,2,2,4,340.0
+1960,Iran,Rome,Italy,False,0,1,3,4,340.0
+1960,Netherlands,Rome,Italy,False,0,1,2,3,340.0
+1960,South Africa,Rome,Italy,False,0,1,2,3,340.0
+1960,Argentina,Rome,Italy,False,0,1,1,2,340.0
+1960,Egypt,Rome,Italy,False,0,1,1,2,340.0
+1960,Canada,Rome,Italy,False,0,1,0,1,340.0
+1960,Formosa,Rome,Italy,False,0,1,0,1,340.0
+1960,Ghana,Rome,Italy,False,0,1,0,1,340.0
+1960,India,Rome,Italy,False,0,1,0,1,340.0
+1960,Morocco,Rome,Italy,False,0,1,0,1,340.0
+1960,Portugal,Rome,Italy,False,0,1,0,1,340.0
+1960,Singapore,Rome,Italy,False,0,1,0,1,340.0
+1960,Brazil,Rome,Italy,False,0,0,2,2,340.0
+1960,British West Indies,Rome,Italy,False,0,0,2,2,340.0
+1960,Iraq,Rome,Italy,False,0,0,1,1,340.0
+1960,Mexico,Rome,Italy,False,0,0,1,1,340.0
+1960,Spain,Rome,Italy,False,0,0,1,1,340.0
+1960,Venezuela,Rome,Italy,False,0,0,1,1,340.0
+1964,United States,Tokyo,Japan,False,36,26,28,90,370.0
+1964,Soviet Union,Tokyo,Japan,False,30,31,35,96,370.0
+1964,Japan,Tokyo,Japan,False,16,5,8,29,370.0
+1964,United Team of Germany,Tokyo,Japan,False,10,22,18,50,370.0
+1964,Italy,Tokyo,Japan,False,10,10,7,27,370.0
+1964,Hungary,Tokyo,Japan,False,10,7,5,22,370.0
+1964,Poland,Tokyo,Japan,False,7,6,10,23,370.0
+1964,Australia,Tokyo,Japan,False,6,2,10,18,370.0
+1964,Czechoslovakia,Tokyo,Japan,False,5,6,3,14,370.0
+1964,Great Britain,Tokyo,Japan,False,4,12,2,18,370.0
+1964,Bulgaria,Tokyo,Japan,False,3,5,2,10,370.0
+1964,Finland,Tokyo,Japan,False,3,0,2,5,370.0
+1964,New Zealand,Tokyo,Japan,False,3,0,2,5,370.0
+1964,Romania,Tokyo,Japan,False,2,4,6,12,370.0
+1964,Netherlands,Tokyo,Japan,False,2,4,4,10,370.0
+1964,Turkey,Tokyo,Japan,False,2,3,1,6,370.0
+1964,Sweden,Tokyo,Japan,False,2,2,4,8,370.0
+1964,Denmark,Tokyo,Japan,False,2,1,3,6,370.0
+1964,Yugoslavia,Tokyo,Japan,False,2,1,2,5,370.0
+1964,Belgium,Tokyo,Japan,False,2,0,1,3,370.0
+1964,France,Tokyo,Japan,False,1,8,6,15,370.0
+1964,Canada,Tokyo,Japan,False,1,2,1,4,370.0
+1964,Switzerland,Tokyo,Japan,False,1,2,1,4,370.0
+1964,Bahamas,Tokyo,Japan,False,1,0,0,1,370.0
+1964,Ethiopia,Tokyo,Japan,False,1,0,0,1,370.0
+1964,India,Tokyo,Japan,False,1,0,0,1,370.0
+1964,South Korea,Tokyo,Japan,False,0,2,1,3,370.0
+1964,Trinidad and Tobago,Tokyo,Japan,False,0,1,2,3,370.0
+1964,Tunisia,Tokyo,Japan,False,0,1,1,2,370.0
+1964,Argentina,Tokyo,Japan,False,0,1,0,1,370.0
+1964,Cuba,Tokyo,Japan,False,0,1,0,1,370.0
+1964,Pakistan,Tokyo,Japan,False,0,1,0,1,370.0
+1964,Philippines,Tokyo,Japan,False,0,1,0,1,370.0
+1964,Iran,Tokyo,Japan,False,0,0,2,2,370.0
+1964,Brazil,Tokyo,Japan,False,0,0,1,1,370.0
+1964,Ghana,Tokyo,Japan,False,0,0,1,1,370.0
+1964,Ireland,Tokyo,Japan,False,0,0,1,1,370.0
+1964,Kenya,Tokyo,Japan,False,0,0,1,1,370.0
+1964,Mexico,Tokyo,Japan,False,0,0,1,1,370.0
+1964,Nigeria,Tokyo,Japan,False,0,0,1,1,370.0
+1964,Uruguay,Tokyo,Japan,False,0,0,1,1,370.0
+1968,United States,Mexico City,Mexico,False,45,28,34,107,386.0
+1968,Soviet Union,Mexico City,Mexico,False,29,32,30,91,386.0
+1968,Japan,Mexico City,Mexico,False,11,7,7,25,386.0
+1968,Hungary,Mexico City,Mexico,False,10,10,12,32,386.0
+1968,East Germany,Mexico City,Mexico,False,9,9,7,25,386.0
+1968,France,Mexico City,Mexico,False,7,3,5,15,386.0
+1968,Czechoslovakia,Mexico City,Mexico,False,7,2,4,13,386.0
+1968,West Germany,Mexico City,Mexico,False,5,11,10,26,386.0
+1968,Australia,Mexico City,Mexico,False,5,7,5,17,386.0
+1968,Great Britain,Mexico City,Mexico,False,5,5,3,13,386.0
+1968,Poland,Mexico City,Mexico,False,5,2,11,18,386.0
+1968,Romania,Mexico City,Mexico,False,4,6,5,15,386.0
+1968,Italy,Mexico City,Mexico,False,3,4,9,16,386.0
+1968,Kenya,Mexico City,Mexico,False,3,4,2,9,386.0
+1968,Mexico,Mexico City,Mexico,False,3,3,3,9,386.0
+1968,Yugoslavia,Mexico City,Mexico,False,3,3,2,8,386.0
+1968,Netherlands,Mexico City,Mexico,False,3,3,1,7,386.0
+1968,Bulgaria,Mexico City,Mexico,False,2,4,3,9,386.0
+1968,Iran,Mexico City,Mexico,False,2,1,2,5,386.0
+1968,Sweden,Mexico City,Mexico,False,2,1,1,4,386.0
+1968,Turkey,Mexico City,Mexico,False,2,0,0,2,386.0
+1968,Denmark,Mexico City,Mexico,False,1,4,3,8,386.0
+1968,Canada,Mexico City,Mexico,False,1,3,1,5,386.0
+1968,Finland,Mexico City,Mexico,False,1,2,1,4,386.0
+1968,Ethiopia,Mexico City,Mexico,False,1,1,0,2,386.0
+1968,Norway,Mexico City,Mexico,False,1,1,0,2,386.0
+1968,New Zealand,Mexico City,Mexico,False,1,0,2,3,386.0
+1968,Tunisia,Mexico City,Mexico,False,1,0,1,2,386.0
+1968,Pakistan,Mexico City,Mexico,False,1,0,0,1,386.0
+1968,Venezuela,Mexico City,Mexico,False,1,0,0,1,386.0
+1968,Cuba,Mexico City,Mexico,False,0,4,0,4,386.0
+1968,Austria,Mexico City,Mexico,False,0,2,2,4,386.0
+1968,Switzerland,Mexico City,Mexico,False,0,1,4,5,386.0
+1968,Mongolia,Mexico City,Mexico,False,0,1,3,4,386.0
+1968,Brazil,Mexico City,Mexico,False,0,1,2,3,386.0
+1968,Belgium,Mexico City,Mexico,False,0,1,1,2,386.0
+1968,South Korea,Mexico City,Mexico,False,0,1,1,2,386.0
+1968,Uganda,Mexico City,Mexico,False,0,1,1,2,386.0
+1968,Cameroon,Mexico City,Mexico,False,0,1,0,1,386.0
+1968,Jamaica,Mexico City,Mexico,False,0,1,0,1,386.0
+1968,Argentina,Mexico City,Mexico,False,0,0,2,2,386.0
+1968,Greece,Mexico City,Mexico,False,0,0,1,1,386.0
+1968,India,Mexico City,Mexico,False,0,0,1,1,386.0
+1968,Taiwan,Mexico City,Mexico,False,0,0,1,1,386.0
+1972,Soviet Union,Munich,West Germany,False,50,27,22,99,439.0
+1972,United States,Munich,West Germany,False,33,31,30,94,439.0
+1972,East Germany,Munich,West Germany,False,20,23,23,66,439.0
+1972,West Germany,Munich,West Germany,False,13,11,16,40,439.0
+1972,Japan,Munich,West Germany,False,13,8,8,29,439.0
+1972,Australia,Munich,West Germany,False,8,7,2,17,439.0
+1972,Poland,Munich,West Germany,False,7,5,9,21,439.0
+1972,Hungary,Munich,West Germany,False,6,13,16,35,439.0
+1972,Bulgaria,Munich,West Germany,False,6,10,5,21,439.0
+1972,Italy,Munich,West Germany,False,5,3,10,18,439.0
+1972,Sweden,Munich,West Germany,False,4,6,6,16,439.0
+1972,Great Britain,Munich,West Germany,False,4,5,9,18,439.0
+1972,Romania,Munich,West Germany,False,3,6,7,16,439.0
+1972,Cuba,Munich,West Germany,False,3,1,4,8,439.0
+1972,Finland,Munich,West Germany,False,3,1,4,8,439.0
+1972,Netherlands,Munich,West Germany,False,3,1,1,5,439.0
+1972,France,Munich,West Germany,False,2,4,7,13,439.0
+1972,Czechoslovakia,Munich,West Germany,False,2,4,2,8,439.0
+1972,Kenya,Munich,West Germany,False,2,3,4,9,439.0
+1972,Yugoslavia,Munich,West Germany,False,2,1,2,5,439.0
+1972,Norway,Munich,West Germany,False,2,1,1,4,439.0
+1972,North Korea,Munich,West Germany,False,1,1,3,5,439.0
+1972,New Zealand,Munich,West Germany,False,1,1,1,3,439.0
+1972,Uganda,Munich,West Germany,False,1,1,0,2,439.0
+1972,Denmark,Munich,West Germany,False,1,0,0,1,439.0
+1972,Switzerland,Munich,West Germany,False,0,3,0,3,439.0
+1972,Canada,Munich,West Germany,False,0,2,3,5,439.0
+1972,Iran,Munich,West Germany,False,0,2,1,3,439.0
+1972,Belgium,Munich,West Germany,False,0,2,0,2,439.0
+1972,Greece,Munich,West Germany,False,0,2,0,2,439.0
+1972,Austria,Munich,West Germany,False,0,1,2,3,439.0
+1972,Colombia,Munich,West Germany,False,0,1,2,3,439.0
+1972,Argentina,Munich,West Germany,False,0,1,0,1,439.0
+1972,Lebanon,Munich,West Germany,False,0,1,0,1,439.0
+1972,Mexico,Munich,West Germany,False,0,1,0,1,439.0
+1972,Mongolia,Munich,West Germany,False,0,1,0,1,439.0
+1972,Pakistan,Munich,West Germany,False,0,1,0,1,439.0
+1972,South Korea,Munich,West Germany,False,0,1,0,1,439.0
+1972,Tunisia,Munich,West Germany,False,0,1,0,1,439.0
+1972,Turkey,Munich,West Germany,False,0,1,0,1,439.0
+1972,Brazil,Munich,West Germany,False,0,0,2,2,439.0
+1972,Ethiopia,Munich,West Germany,False,0,0,2,2,439.0
+1972,Ghana,Munich,West Germany,False,0,0,1,1,439.0
+1972,India,Munich,West Germany,False,0,0,1,1,439.0
+1972,Jamaica,Munich,West Germany,False,0,0,1,1,439.0
+1972,Niger,Munich,West Germany,False,0,0,1,1,439.0
+1972,Nigeria,Munich,West Germany,False,0,0,1,1,439.0
+1972,Spain,Munich,West Germany,False,0,0,1,1,439.0
+1976,Soviet Union,Montreal,Canada,False,49,41,35,125,0.0
+1976,East Germany,Montreal,Canada,False,40,25,25,90,0.0
+1976,United States,Montreal,Canada,False,34,35,25,94,0.0
+1976,West Germany,Montreal,Canada,False,10,12,17,39,0.0
+1976,Japan,Montreal,Canada,False,9,6,10,25,0.0
+1976,Poland,Montreal,Canada,False,7,6,13,26,0.0
+1976,Bulgaria,Montreal,Canada,False,6,9,7,22,0.0
+1976,Cuba,Montreal,Canada,False,6,4,3,13,0.0
+1976,Romania,Montreal,Canada,False,4,9,14,27,0.0
+1976,Hungary,Montreal,Canada,False,4,5,13,22,0.0
+1976,Finland,Montreal,Canada,False,4,2,0,6,0.0
+1976,Sweden,Montreal,Canada,False,4,1,0,5,0.0
+1976,Great Britain,Montreal,Canada,False,3,5,5,13,0.0
+1976,Italy,Montreal,Canada,False,2,7,4,13,0.0
+1976,France,Montreal,Canada,False,2,3,4,9,0.0
+1976,Yugoslavia,Montreal,Canada,False,2,3,3,8,0.0
+1976,Czechoslovakia,Montreal,Canada,False,2,2,4,8,0.0
+1976,New Zealand,Montreal,Canada,False,2,1,1,4,0.0
+1976,South Korea,Montreal,Canada,False,1,1,4,6,0.0
+1976,Switzerland,Montreal,Canada,False,1,1,2,4,0.0
+1976,Jamaica,Montreal,Canada,False,1,1,0,2,0.0
+1976,North Korea,Montreal,Canada,False,1,1,0,2,0.0
+1976,Norway,Montreal,Canada,False,1,1,0,2,0.0
+1976,Denmark,Montreal,Canada,False,1,0,2,3,0.0
+1976,Mexico,Montreal,Canada,False,1,0,1,2,0.0
+1976,Trinidad and Tobago,Montreal,Canada,False,1,0,0,1,0.0
+1976,Canada,Montreal,Canada,False,0,5,6,11,0.0
+1976,Belgium,Montreal,Canada,False,0,3,3,6,0.0
+1976,Netherlands,Montreal,Canada,False,0,2,3,5,0.0
+1976,Portugal,Montreal,Canada,False,0,2,0,2,0.0
+1976,Spain,Montreal,Canada,False,0,2,0,2,0.0
+1976,Australia,Montreal,Canada,False,0,1,4,5,0.0
+1976,Iran,Montreal,Canada,False,0,1,1,2,0.0
+1976,Mongolia,Montreal,Canada,False,0,1,0,1,0.0
+1976,Venezuela,Montreal,Canada,False,0,1,0,1,0.0
+1976,Brazil,Montreal,Canada,False,0,0,2,2,0.0
+1976,Austria,Montreal,Canada,False,0,0,1,1,0.0
+1976,Bermuda,Montreal,Canada,False,0,0,1,1,0.0
+1976,Pakistan,Montreal,Canada,False,0,0,1,1,0.0
+1976,Puerto Rico,Montreal,Canada,False,0,0,1,1,0.0
+1976,Thailand,Montreal,Canada,False,0,0,1,1,0.0
+1980,Soviet Union,Moscow,Soviet Union,False,80,69,46,195,0.0
+1980,East Germany,Moscow,Soviet Union,False,47,37,42,126,0.0
+1980,Bulgaria,Moscow,Soviet Union,False,8,16,17,41,0.0
+1980,Cuba,Moscow,Soviet Union,False,8,7,5,20,0.0
+1980,Italy,Moscow,Soviet Union,False,8,3,4,15,0.0
+1980,Hungary,Moscow,Soviet Union,False,7,10,15,32,0.0
+1980,Romania,Moscow,Soviet Union,False,6,6,13,25,0.0
+1980,France,Moscow,Soviet Union,False,6,5,3,14,0.0
+1980,Great Britain,Moscow,Soviet Union,False,5,7,9,21,0.0
+1980,Poland,Moscow,Soviet Union,False,3,14,15,32,0.0
+1980,Sweden,Moscow,Soviet Union,False,3,3,6,12,0.0
+1980,Finland,Moscow,Soviet Union,False,3,1,4,8,0.0
+1980,Czechoslovakia,Moscow,Soviet Union,False,2,3,9,14,0.0
+1980,Yugoslavia,Moscow,Soviet Union,False,2,3,4,9,0.0
+1980,Australia,Moscow,Soviet Union,False,2,2,5,9,0.0
+1980,Denmark,Moscow,Soviet Union,False,2,1,2,5,0.0
+1980,Brazil,Moscow,Soviet Union,False,2,0,2,4,0.0
+1980,Ethiopia,Moscow,Soviet Union,False,2,0,2,4,0.0
+1980,Switzerland,Moscow,Soviet Union,False,2,0,0,2,0.0
+1980,Spain,Moscow,Soviet Union,False,1,3,2,6,0.0
+1980,Austria,Moscow,Soviet Union,False,1,2,1,4,0.0
+1980,Greece,Moscow,Soviet Union,False,1,0,2,3,0.0
+1980,Belgium,Moscow,Soviet Union,False,1,0,0,1,0.0
+1980,India,Moscow,Soviet Union,False,1,0,0,1,0.0
+1980,Zimbabwe,Moscow,Soviet Union,False,1,0,0,1,0.0
+1980,North Korea,Moscow,Soviet Union,False,0,3,2,5,0.0
+1980,Mongolia,Moscow,Soviet Union,False,0,2,2,4,0.0
+1980,Tanzania,Moscow,Soviet Union,False,0,2,0,2,0.0
+1980,Mexico,Moscow,Soviet Union,False,0,1,3,4,0.0
+1980,Netherlands,Moscow,Soviet Union,False,0,1,2,3,0.0
+1980,Ireland,Moscow,Soviet Union,False,0,1,1,2,0.0
+1980,Uganda,Moscow,Soviet Union,False,0,1,0,1,0.0
+1980,Venezuela,Moscow,Soviet Union,False,0,1,0,1,0.0
+1980,Jamaica,Moscow,Soviet Union,False,0,0,3,3,0.0
+1980,Guyana,Moscow,Soviet Union,False,0,0,1,1,0.0
+1980,Lebanon,Moscow,Soviet Union,False,0,0,1,1,0.0
+1984,United States,Los Angeles,United States,False,83,61,30,174,0.0
+1984,Romania,Los Angeles,United States,False,20,16,17,53,0.0
+1984,West Germany,Los Angeles,United States,False,17,19,23,59,0.0
+1984,China,Los Angeles,United States,False,15,8,9,32,0.0
+1984,Italy,Los Angeles,United States,False,14,6,12,32,0.0
+1984,Canada,Los Angeles,United States,False,10,18,16,44,0.0
+1984,Japan,Los Angeles,United States,False,10,8,14,32,0.0
+1984,New Zealand,Los Angeles,United States,False,8,1,2,11,0.0
+1984,Yugoslavia,Los Angeles,United States,False,7,4,7,18,0.0
+1984,South Korea,Los Angeles,United States,False,6,6,7,19,0.0
+1984,Great Britain,Los Angeles,United States,False,5,11,21,37,0.0
+1984,France,Los Angeles,United States,False,5,7,16,28,0.0
+1984,Netherlands,Los Angeles,United States,False,5,2,6,13,0.0
+1984,Australia,Los Angeles,United States,False,4,8,12,24,0.0
+1984,Finland,Los Angeles,United States,False,4,2,6,12,0.0
+1984,Sweden,Los Angeles,United States,False,2,11,6,19,0.0
+1984,Mexico,Los Angeles,United States,False,2,3,1,6,0.0
+1984,Morocco,Los Angeles,United States,False,2,0,0,2,0.0
+1984,Brazil,Los Angeles,United States,False,1,5,2,8,0.0
+1984,Spain,Los Angeles,United States,False,1,2,2,5,0.0
+1984,Belgium,Los Angeles,United States,False,1,1,2,4,0.0
+1984,Austria,Los Angeles,United States,False,1,1,1,3,0.0
+1984,Kenya,Los Angeles,United States,False,1,0,2,3,0.0
+1984,Portugal,Los Angeles,United States,False,1,0,2,3,0.0
+1984,Pakistan,Los Angeles,United States,False,1,0,0,1,0.0
+1984,Switzerland,Los Angeles,United States,False,0,4,4,8,0.0
+1984,Denmark,Los Angeles,United States,False,0,3,3,6,0.0
+1984,Jamaica,Los Angeles,United States,False,0,1,2,3,0.0
+1984,Norway,Los Angeles,United States,False,0,1,2,3,0.0
+1984,Greece,Los Angeles,United States,False,0,1,1,2,0.0
+1984,Nigeria,Los Angeles,United States,False,0,1,1,2,0.0
+1984,Puerto Rico,Los Angeles,United States,False,0,1,1,2,0.0
+1984,Colombia,Los Angeles,United States,False,0,1,0,1,0.0
+1984,Egypt,Los Angeles,United States,False,0,1,0,1,0.0
+1984,Ireland,Los Angeles,United States,False,0,1,0,1,0.0
+1984,Ivory Coast,Los Angeles,United States,False,0,1,0,1,0.0
+1984,Peru,Los Angeles,United States,False,0,1,0,1,0.0
+1984,Syria,Los Angeles,United States,False,0,1,0,1,0.0
+1984,Thailand,Los Angeles,United States,False,0,1,0,1,0.0
+1984,Turkey,Los Angeles,United States,False,0,0,3,3,0.0
+1984,Venezuela,Los Angeles,United States,False,0,0,3,3,0.0
+1984,Algeria,Los Angeles,United States,False,0,0,2,2,0.0
+1984,Cameroon,Los Angeles,United States,False,0,0,1,1,0.0
+1984,Chinese Taipei,Los Angeles,United States,False,0,0,1,1,0.0
+1984,Dominican Republic,Los Angeles,United States,False,0,0,1,1,0.0
+1984,Iceland,Los Angeles,United States,False,0,0,1,1,0.0
+1984,Zambia,Los Angeles,United States,False,0,0,1,1,0.0
+1988,Soviet Union,Seoul,South Korea,False,55,31,46,132,0.0
+1988,East Germany,Seoul,South Korea,False,37,35,30,102,0.0
+1988,United States,Seoul,South Korea,False,36,31,27,94,0.0
+1988,South Korea,Seoul,South Korea,False,12,10,11,33,0.0
+1988,West Germany,Seoul,South Korea,False,11,14,15,40,0.0
+1988,Hungary,Seoul,South Korea,False,11,6,6,23,0.0
+1988,Bulgaria,Seoul,South Korea,False,10,12,13,35,0.0
+1988,Romania,Seoul,South Korea,False,7,11,6,24,0.0
+1988,France,Seoul,South Korea,False,6,4,6,16,0.0
+1988,Italy,Seoul,South Korea,False,6,4,4,14,0.0
+1988,China,Seoul,South Korea,False,5,11,12,28,0.0
+1988,Great Britain,Seoul,South Korea,False,5,10,9,24,0.0
+1988,Kenya,Seoul,South Korea,False,5,2,2,9,0.0
+1988,Japan,Seoul,South Korea,False,4,3,7,14,0.0
+1988,Australia,Seoul,South Korea,False,3,6,5,14,0.0
+1988,Yugoslavia,Seoul,South Korea,False,3,4,5,12,0.0
+1988,Czechoslovakia,Seoul,South Korea,False,3,3,2,8,0.0
+1988,New Zealand,Seoul,South Korea,False,3,2,8,13,0.0
+1988,Canada,Seoul,South Korea,False,3,2,5,10,0.0
+1988,Poland,Seoul,South Korea,False,2,5,9,16,0.0
+1988,Norway,Seoul,South Korea,False,2,3,0,5,0.0
+1988,Netherlands,Seoul,South Korea,False,2,2,5,9,0.0
+1988,Denmark,Seoul,South Korea,False,2,1,1,4,0.0
+1988,Brazil,Seoul,South Korea,False,1,2,3,6,0.0
+1988,Finland,Seoul,South Korea,False,1,1,2,4,0.0
+1988,Spain,Seoul,South Korea,False,1,1,2,4,0.0
+1988,Turkey,Seoul,South Korea,False,1,1,0,2,0.0
+1988,Morocco,Seoul,South Korea,False,1,0,2,3,0.0
+1988,Austria,Seoul,South Korea,False,1,0,0,1,0.0
+1988,Portugal,Seoul,South Korea,False,1,0,0,1,0.0
+1988,Suriname,Seoul,South Korea,False,1,0,0,1,0.0
+1988,Sweden,Seoul,South Korea,False,0,4,7,11,0.0
+1988,Switzerland,Seoul,South Korea,False,0,2,2,4,0.0
+1988,Jamaica,Seoul,South Korea,False,0,2,0,2,0.0
+1988,Argentina,Seoul,South Korea,False,0,1,1,2,0.0
+1988,Chile,Seoul,South Korea,False,0,1,0,1,0.0
+1988,Costa Rica,Seoul,South Korea,False,0,1,0,1,0.0
+1988,Indonesia,Seoul,South Korea,False,0,1,0,1,0.0
+1988,Iran,Seoul,South Korea,False,0,1,0,1,0.0
+1988,Netherlands Antilles,Seoul,South Korea,False,0,1,0,1,0.0
+1988,Peru,Seoul,South Korea,False,0,1,0,1,0.0
+1988,Senegal,Seoul,South Korea,False,0,1,0,1,0.0
+1988,Virgin Islands,Seoul,South Korea,False,0,1,0,1,0.0
+1988,Belgium,Seoul,South Korea,False,0,0,2,2,0.0
+1988,Mexico,Seoul,South Korea,False,0,0,2,2,0.0
+1988,Colombia,Seoul,South Korea,False,0,0,1,1,0.0
+1988,Djibouti,Seoul,South Korea,False,0,0,1,1,0.0
+1988,Greece,Seoul,South Korea,False,0,0,1,1,0.0
+1988,Mongolia,Seoul,South Korea,False,0,0,1,1,0.0
+1988,Pakistan,Seoul,South Korea,False,0,0,1,1,0.0
+1988,Philippines,Seoul,South Korea,False,0,0,1,1,0.0
+1988,Thailand,Seoul,South Korea,False,0,0,1,1,0.0
+1992,Unified Team,Barcelona,Spain,False,45,38,29,112,0.0
+1992,United States,Barcelona,Spain,False,37,34,37,108,0.0
+1992,Germany,Barcelona,Spain,False,33,21,28,82,0.0
+1992,China,Barcelona,Spain,False,16,22,16,54,0.0
+1992,Cuba,Barcelona,Spain,False,14,6,11,31,0.0
+1992,Spain,Barcelona,Spain,False,13,7,2,22,0.0
+1992,South Korea,Barcelona,Spain,False,12,5,12,29,0.0
+1992,Hungary,Barcelona,Spain,False,11,12,7,30,0.0
+1992,France,Barcelona,Spain,False,8,5,16,29,0.0
+1992,Australia,Barcelona,Spain,False,7,9,11,27,0.0
+1992,Canada,Barcelona,Spain,False,7,4,7,18,0.0
+1992,Italy,Barcelona,Spain,False,6,5,8,19,0.0
+1992,Great Britain,Barcelona,Spain,False,5,3,12,20,0.0
+1992,Romania,Barcelona,Spain,False,4,6,8,18,0.0
+1992,Czechoslovakia,Barcelona,Spain,False,4,2,1,7,0.0
+1992,North Korea,Barcelona,Spain,False,4,0,5,9,0.0
+1992,Japan,Barcelona,Spain,False,3,8,11,22,0.0
+1992,Bulgaria,Barcelona,Spain,False,3,7,6,16,0.0
+1992,Poland,Barcelona,Spain,False,3,6,10,19,0.0
+1992,Netherlands,Barcelona,Spain,False,2,6,7,15,0.0
+1992,Kenya,Barcelona,Spain,False,2,4,2,8,0.0
+1992,Norway,Barcelona,Spain,False,2,4,1,7,0.0
+1992,Turkey,Barcelona,Spain,False,2,2,2,6,0.0
+1992,Indonesia,Barcelona,Spain,False,2,2,1,5,0.0
+1992,Brazil,Barcelona,Spain,False,2,1,0,3,0.0
+1992,Greece,Barcelona,Spain,False,2,0,0,2,0.0
+1992,Sweden,Barcelona,Spain,False,1,7,4,12,0.0
+1992,New Zealand,Barcelona,Spain,False,1,4,5,10,0.0
+1992,Finland,Barcelona,Spain,False,1,2,2,5,0.0
+1992,Denmark,Barcelona,Spain,False,1,1,4,6,0.0
+1992,Morocco,Barcelona,Spain,False,1,1,1,3,0.0
+1992,Ireland,Barcelona,Spain,False,1,1,0,2,0.0
+1992,Ethiopia,Barcelona,Spain,False,1,0,2,3,0.0
+1992,Algeria,Barcelona,Spain,False,1,0,1,2,0.0
+1992,Estonia,Barcelona,Spain,False,1,0,1,2,0.0
+1992,Lithuania,Barcelona,Spain,False,1,0,1,2,0.0
+1992,Switzerland,Barcelona,Spain,False,1,0,0,1,0.0
+1992,Jamaica,Barcelona,Spain,False,0,3,1,4,0.0
+1992,Nigeria,Barcelona,Spain,False,0,3,1,4,0.0
+1992,Latvia,Barcelona,Spain,False,0,2,1,3,0.0
+1992,Austria,Barcelona,Spain,False,0,2,0,2,0.0
+1992,Namibia,Barcelona,Spain,False,0,2,0,2,0.0
+1992,South Africa,Barcelona,Spain,False,0,2,0,2,0.0
+1992,Belgium,Barcelona,Spain,False,0,1,2,3,0.0
+1992,Croatia,Barcelona,Spain,False,0,1,2,3,0.0
+1992,Independent Olympic Participants,Barcelona,Spain,False,0,1,2,3,0.0
+1992,Iran,Barcelona,Spain,False,0,1,2,3,0.0
+1992,Israel,Barcelona,Spain,False,0,1,1,2,0.0
+1992,Chinese Taipei,Barcelona,Spain,False,0,1,0,1,0.0
+1992,Mexico,Barcelona,Spain,False,0,1,0,1,0.0
+1992,Peru,Barcelona,Spain,False,0,1,0,1,0.0
+1992,Mongolia,Barcelona,Spain,False,0,0,2,2,0.0
+1992,Slovenia,Barcelona,Spain,False,0,0,2,2,0.0
+1992,Argentina,Barcelona,Spain,False,0,0,1,1,0.0
+1992,Bahamas,Barcelona,Spain,False,0,0,1,1,0.0
+1992,Colombia,Barcelona,Spain,False,0,0,1,1,0.0
+1992,Ghana,Barcelona,Spain,False,0,0,1,1,0.0
+1992,Malaysia,Barcelona,Spain,False,0,0,1,1,0.0
+1992,Pakistan,Barcelona,Spain,False,0,0,1,1,0.0
+1992,Philippines,Barcelona,Spain,False,0,0,1,1,0.0
+1992,Puerto Rico,Barcelona,Spain,False,0,0,1,1,0.0
+1992,Qatar,Barcelona,Spain,False,0,0,1,1,0.0
+1992,Suriname,Barcelona,Spain,False,0,0,1,1,0.0
+1992,Thailand,Barcelona,Spain,False,0,0,1,1,0.0
+1996,United States,Atlanta,United States,False,44,32,25,101,0.0
+1996,Russia,Atlanta,United States,False,26,21,16,63,0.0
+1996,Germany,Atlanta,United States,False,20,18,27,65,0.0
+1996,China,Atlanta,United States,False,16,22,12,50,0.0
+1996,France,Atlanta,United States,False,15,7,15,37,0.0
+1996,Italy,Atlanta,United States,False,13,10,12,35,0.0
+1996,Australia,Atlanta,United States,False,9,9,23,41,0.0
+1996,Cuba,Atlanta,United States,False,9,8,8,25,0.0
+1996,Ukraine,Atlanta,United States,False,9,2,12,23,0.0
+1996,South Korea,Atlanta,United States,False,7,15,5,27,0.0
+1996,Poland,Atlanta,United States,False,7,5,5,17,0.0
+1996,Hungary,Atlanta,United States,False,7,4,10,21,0.0
+1996,Spain,Atlanta,United States,False,5,6,6,17,0.0
+1996,Romania,Atlanta,United States,False,4,7,9,20,0.0
+1996,Netherlands,Atlanta,United States,False,4,5,10,19,0.0
+1996,Greece,Atlanta,United States,False,4,4,0,8,0.0
+1996,Czech Republic,Atlanta,United States,False,4,3,4,11,0.0
+1996,Switzerland,Atlanta,United States,False,4,3,0,7,0.0
+1996,Denmark,Atlanta,United States,False,4,1,1,6,0.0
+1996,Turkey,Atlanta,United States,False,4,1,1,6,0.0
+1996,Canada,Atlanta,United States,False,3,11,8,22,0.0
+1996,Bulgaria,Atlanta,United States,False,3,7,5,15,0.0
+1996,Japan,Atlanta,United States,False,3,6,5,14,0.0
+1996,Kazakhstan,Atlanta,United States,False,3,4,4,11,0.0
+1996,Brazil,Atlanta,United States,False,3,3,9,15,0.0
+1996,New Zealand,Atlanta,United States,False,3,2,1,6,0.0
+1996,South Africa,Atlanta,United States,False,3,1,1,5,0.0
+1996,Ireland,Atlanta,United States,False,3,0,1,4,0.0
+1996,Sweden,Atlanta,United States,False,2,4,2,8,0.0
+1996,Norway,Atlanta,United States,False,2,2,3,7,0.0
+1996,Belgium,Atlanta,United States,False,2,2,2,6,0.0
+1996,Nigeria,Atlanta,United States,False,2,1,3,6,0.0
+1996,North Korea,Atlanta,United States,False,2,1,2,5,0.0
+1996,Algeria,Atlanta,United States,False,2,0,1,3,0.0
+1996,Ethiopia,Atlanta,United States,False,2,0,1,3,0.0
+1996,Great Britain,Atlanta,United States,False,1,8,6,15,0.0
+1996,Belarus,Atlanta,United States,False,1,6,8,15,0.0
+1996,Kenya,Atlanta,United States,False,1,4,3,8,0.0
+1996,Jamaica,Atlanta,United States,False,1,3,2,6,0.0
+1996,Finland,Atlanta,United States,False,1,2,1,4,0.0
+1996,FR Yugoslavia,Atlanta,United States,False,1,1,2,4,0.0
+1996,Indonesia,Atlanta,United States,False,1,1,2,4,0.0
+1996,Iran,Atlanta,United States,False,1,1,1,3,0.0
+1996,Slovakia,Atlanta,United States,False,1,1,1,3,0.0
+1996,Armenia,Atlanta,United States,False,1,1,0,2,0.0
+1996,Croatia,Atlanta,United States,False,1,1,0,2,0.0
+1996,Portugal,Atlanta,United States,False,1,0,1,2,0.0
+1996,Thailand,Atlanta,United States,False,1,0,1,2,0.0
+1996,Burundi,Atlanta,United States,False,1,0,0,1,0.0
+1996,Costa Rica,Atlanta,United States,False,1,0,0,1,0.0
+1996,Ecuador,Atlanta,United States,False,1,0,0,1,0.0
+1996,Hong Kong,Atlanta,United States,False,1,0,0,1,0.0
+1996,Syria,Atlanta,United States,False,1,0,0,1,0.0
+1996,Argentina,Atlanta,United States,False,0,2,1,3,0.0
+1996,Namibia,Atlanta,United States,False,0,2,0,2,0.0
+1996,Slovenia,Atlanta,United States,False,0,2,0,2,0.0
+1996,Austria,Atlanta,United States,False,0,1,2,3,0.0
+1996,Malaysia,Atlanta,United States,False,0,1,1,2,0.0
+1996,Moldova,Atlanta,United States,False,0,1,1,2,0.0
+1996,Uzbekistan,Atlanta,United States,False,0,1,1,2,0.0
+1996,Azerbaijan,Atlanta,United States,False,0,1,0,1,0.0
+1996,Bahamas,Atlanta,United States,False,0,1,0,1,0.0
+1996,Chinese Taipei,Atlanta,United States,False,0,1,0,1,0.0
+1996,Latvia,Atlanta,United States,False,0,1,0,1,0.0
+1996,Philippines,Atlanta,United States,False,0,1,0,1,0.0
+1996,Tonga,Atlanta,United States,False,0,1,0,1,0.0
+1996,Zambia,Atlanta,United States,False,0,1,0,1,0.0
+1996,Georgia,Atlanta,United States,False,0,0,2,2,0.0
+1996,Morocco,Atlanta,United States,False,0,0,2,2,0.0
+1996,Trinidad and Tobago,Atlanta,United States,False,0,0,2,2,0.0
+1996,India,Atlanta,United States,False,0,0,1,1,0.0
+1996,Israel,Atlanta,United States,False,0,0,1,1,0.0
+1996,Lithuania,Atlanta,United States,False,0,0,1,1,0.0
+1996,Mexico,Atlanta,United States,False,0,0,1,1,0.0
+1996,Mongolia,Atlanta,United States,False,0,0,1,1,0.0
+1996,Mozambique,Atlanta,United States,False,0,0,1,1,0.0
+1996,Puerto Rico,Atlanta,United States,False,0,0,1,1,0.0
+1996,Tunisia,Atlanta,United States,False,0,0,1,1,0.0
+1996,Uganda,Atlanta,United States,False,0,0,1,1,0.0
+2000,United States,Sydney,Australia,False,37,24,32,93,0.0
+2000,Russia,Sydney,Australia,False,32,28,29,89,0.0
+2000,China,Sydney,Australia,False,28,16,14,58,0.0
+2000,Australia,Sydney,Australia,False,16,25,17,58,0.0
+2000,Germany,Sydney,Australia,False,13,17,26,56,0.0
+2000,France,Sydney,Australia,False,13,14,11,38,0.0
+2000,Italy,Sydney,Australia,False,13,8,13,34,0.0
+2000,Netherlands,Sydney,Australia,False,12,9,4,25,0.0
+2000,Cuba,Sydney,Australia,False,11,11,7,29,0.0
+2000,Great Britain,Sydney,Australia,False,11,10,7,28,0.0
+2000,Romania,Sydney,Australia,False,11,6,9,26,0.0
+2000,South Korea,Sydney,Australia,False,8,10,10,28,0.0
+2000,Hungary,Sydney,Australia,False,8,6,3,17,0.0
+2000,Poland,Sydney,Australia,False,6,5,3,14,0.0
+2000,Japan,Sydney,Australia,False,5,8,5,18,0.0
+2000,Bulgaria,Sydney,Australia,False,5,6,2,13,0.0
+2000,Greece,Sydney,Australia,False,4,6,3,13,0.0
+2000,Sweden,Sydney,Australia,False,4,5,3,12,0.0
+2000,Norway,Sydney,Australia,False,4,3,3,10,0.0
+2000,Ethiopia,Sydney,Australia,False,4,1,3,8,0.0
+2000,Ukraine,Sydney,Australia,False,3,10,10,23,0.0
+2000,Kazakhstan,Sydney,Australia,False,3,4,0,7,0.0
+2000,Belarus,Sydney,Australia,False,3,3,11,17,0.0
+2000,Canada,Sydney,Australia,False,3,3,8,14,0.0
+2000,Spain,Sydney,Australia,False,3,3,5,11,0.0
+2000,Turkey,Sydney,Australia,False,3,0,2,5,0.0
+2000,Iran,Sydney,Australia,False,3,0,1,4,0.0
+2000,Czech Republic,Sydney,Australia,False,2,3,3,8,0.0
+2000,Kenya,Sydney,Australia,False,2,3,2,7,0.0
+2000,Denmark,Sydney,Australia,False,2,3,1,6,0.0
+2000,Finland,Sydney,Australia,False,2,1,1,4,0.0
+2000,Austria,Sydney,Australia,False,2,1,0,3,0.0
+2000,Lithuania,Sydney,Australia,False,2,0,3,5,0.0
+2000,Azerbaijan,Sydney,Australia,False,2,0,1,3,0.0
+2000,Bahamas,Sydney,Australia,False,2,0,1,3,0.0
+2000,Slovenia,Sydney,Australia,False,2,0,0,2,0.0
+2000,Switzerland,Sydney,Australia,False,1,6,2,9,0.0
+2000,Indonesia,Sydney,Australia,False,1,3,2,6,0.0
+2000,Slovakia,Sydney,Australia,False,1,3,1,5,0.0
+2000,Mexico,Sydney,Australia,False,1,2,3,6,0.0
+2000,Nigeria,Sydney,Australia,False,1,2,0,3,0.0
+2000,Algeria,Sydney,Australia,False,1,1,3,5,0.0
+2000,Uzbekistan,Sydney,Australia,False,1,1,2,4,0.0
+2000,FR Yugoslavia,Sydney,Australia,False,1,1,1,3,0.0
+2000,Latvia,Sydney,Australia,False,1,1,1,3,0.0
+2000,New Zealand,Sydney,Australia,False,1,0,3,4,0.0
+2000,Estonia,Sydney,Australia,False,1,0,2,3,0.0
+2000,Thailand,Sydney,Australia,False,1,0,2,3,0.0
+2000,Croatia,Sydney,Australia,False,1,0,1,2,0.0
+2000,Cameroon,Sydney,Australia,False,1,0,0,1,0.0
+2000,Colombia,Sydney,Australia,False,1,0,0,1,0.0
+2000,Mozambique,Sydney,Australia,False,1,0,0,1,0.0
+2000,Brazil,Sydney,Australia,False,0,6,6,12,0.0
+2000,Jamaica,Sydney,Australia,False,0,6,3,9,0.0
+2000,Belgium,Sydney,Australia,False,0,2,3,5,0.0
+2000,South Africa,Sydney,Australia,False,0,2,3,5,0.0
+2000,Argentina,Sydney,Australia,False,0,2,2,4,0.0
+2000,Chinese Taipei,Sydney,Australia,False,0,1,4,5,0.0
+2000,Morocco,Sydney,Australia,False,0,1,4,5,0.0
+2000,North Korea,Sydney,Australia,False,0,1,3,4,0.0
+2000,Moldova,Sydney,Australia,False,0,1,1,2,0.0
+2000,Saudi Arabia,Sydney,Australia,False,0,1,1,2,0.0
+2000,Trinidad and Tobago,Sydney,Australia,False,0,1,1,2,0.0
+2000,Ireland,Sydney,Australia,False,0,1,0,1,0.0
+2000,Sri Lanka,Sydney,Australia,False,0,1,0,1,0.0
+2000,Uruguay,Sydney,Australia,False,0,1,0,1,0.0
+2000,Vietnam,Sydney,Australia,False,0,1,0,1,0.0
+2000,Georgia,Sydney,Australia,False,0,0,6,6,0.0
+2000,Costa Rica,Sydney,Australia,False,0,0,2,2,0.0
+2000,Portugal,Sydney,Australia,False,0,0,2,2,0.0
+2000,Armenia,Sydney,Australia,False,0,0,1,1,0.0
+2000,Barbados,Sydney,Australia,False,0,0,1,1,0.0
+2000,Chile,Sydney,Australia,False,0,0,1,1,0.0
+2000,Iceland,Sydney,Australia,False,0,0,1,1,0.0
+2000,India,Sydney,Australia,False,0,0,1,1,0.0
+2000,Israel,Sydney,Australia,False,0,0,1,1,0.0
+2000,Kuwait,Sydney,Australia,False,0,0,1,1,0.0
+2000,Kyrgyzstan,Sydney,Australia,False,0,0,1,1,0.0
+2000,Macedonia,Sydney,Australia,False,0,0,1,1,0.0
+2000,Qatar,Sydney,Australia,False,0,0,1,1,0.0
+2004,United States,Athens,Greece,False,36,39,26,101,0.0
+2004,China,Athens,Greece,False,32,17,14,63,0.0
+2004,Russia,Athens,Greece,False,28,26,36,90,0.0
+2004,Australia,Athens,Greece,False,17,16,17,50,0.0
+2004,Japan,Athens,Greece,False,16,9,12,37,0.0
+2004,Germany,Athens,Greece,False,13,16,20,49,0.0
+2004,France,Athens,Greece,False,11,9,13,33,0.0
+2004,Italy,Athens,Greece,False,10,11,11,32,0.0
+2004,South Korea,Athens,Greece,False,9,12,9,30,0.0
+2004,Great Britain,Athens,Greece,False,9,9,12,30,0.0
+2004,Cuba,Athens,Greece,False,9,7,11,27,0.0
+2004,Hungary,Athens,Greece,False,8,6,3,17,0.0
+2004,Ukraine,Athens,Greece,False,8,5,9,22,0.0
+2004,Romania,Athens,Greece,False,8,5,6,19,0.0
+2004,Greece,Athens,Greece,False,6,6,4,16,0.0
+2004,Brazil,Athens,Greece,False,5,2,3,10,0.0
+2004,Norway,Athens,Greece,False,5,0,1,6,0.0
+2004,Netherlands,Athens,Greece,False,4,9,9,22,0.0
+2004,Sweden,Athens,Greece,False,4,2,1,7,0.0
+2004,Spain,Athens,Greece,False,3,11,6,20,0.0
+2004,Canada,Athens,Greece,False,3,6,3,12,0.0
+2004,Turkey,Athens,Greece,False,3,3,4,10,0.0
+2004,Poland,Athens,Greece,False,3,2,5,10,0.0
+2004,New Zealand,Athens,Greece,False,3,2,0,5,0.0
+2004,Thailand,Athens,Greece,False,3,1,4,8,0.0
+2004,Belarus,Athens,Greece,False,2,5,6,13,0.0
+2004,Austria,Athens,Greece,False,2,4,1,7,0.0
+2004,Ethiopia,Athens,Greece,False,2,3,2,7,0.0
+2004,Iran,Athens,Greece,False,2,2,2,6,0.0
+2004,Slovakia,Athens,Greece,False,2,2,2,6,0.0
+2004,Chinese Taipei,Athens,Greece,False,2,2,1,5,0.0
+2004,Georgia,Athens,Greece,False,2,2,0,4,0.0
+2004,Bulgaria,Athens,Greece,False,2,1,9,12,0.0
+2004,Denmark,Athens,Greece,False,2,1,5,8,0.0
+2004,Jamaica,Athens,Greece,False,2,1,2,5,0.0
+2004,Uzbekistan,Athens,Greece,False,2,1,2,5,0.0
+2004,Morocco,Athens,Greece,False,2,1,0,3,0.0
+2004,Argentina,Athens,Greece,False,2,0,4,6,0.0
+2004,Chile,Athens,Greece,False,2,0,1,3,0.0
+2004,Kazakhstan,Athens,Greece,False,1,4,3,8,0.0
+2004,Kenya,Athens,Greece,False,1,4,2,7,0.0
+2004,Czech Republic,Athens,Greece,False,1,3,5,9,0.0
+2004,South Africa,Athens,Greece,False,1,3,2,6,0.0
+2004,Croatia,Athens,Greece,False,1,2,2,5,0.0
+2004,Lithuania,Athens,Greece,False,1,2,0,3,0.0
+2004,Egypt,Athens,Greece,False,1,1,3,5,0.0
+2004,Switzerland,Athens,Greece,False,1,1,3,5,0.0
+2004,Indonesia,Athens,Greece,False,1,1,2,4,0.0
+2004,Zimbabwe,Athens,Greece,False,1,1,1,3,0.0
+2004,Azerbaijan,Athens,Greece,False,1,0,4,5,0.0
+2004,Belgium,Athens,Greece,False,1,0,2,3,0.0
+2004,Bahamas,Athens,Greece,False,1,0,1,2,0.0
+2004,Israel,Athens,Greece,False,1,0,1,2,0.0
+2004,Cameroon,Athens,Greece,False,1,0,0,1,0.0
+2004,Dominican Republic,Athens,Greece,False,1,0,0,1,0.0
+2004,United Arab Emirates,Athens,Greece,False,1,0,0,1,0.0
+2004,North Korea,Athens,Greece,False,0,4,1,5,0.0
+2004,Latvia,Athens,Greece,False,0,4,0,4,0.0
+2004,Mexico,Athens,Greece,False,0,3,1,4,0.0
+2004,Portugal,Athens,Greece,False,0,2,1,3,0.0
+2004,Finland,Athens,Greece,False,0,2,0,2,0.0
+2004,Serbia and Montenegro,Athens,Greece,False,0,2,0,2,0.0
+2004,Slovenia,Athens,Greece,False,0,1,3,4,0.0
+2004,Estonia,Athens,Greece,False,0,1,2,3,0.0
+2004,Hong Kong,Athens,Greece,False,0,1,0,1,0.0
+2004,India,Athens,Greece,False,0,1,0,1,0.0
+2004,Paraguay,Athens,Greece,False,0,1,0,1,0.0
+2004,Colombia,Athens,Greece,False,0,0,2,2,0.0
+2004,Nigeria,Athens,Greece,False,0,0,2,2,0.0
+2004,Venezuela,Athens,Greece,False,0,0,2,2,0.0
+2004,Eritrea,Athens,Greece,False,0,0,1,1,0.0
+2004,Mongolia,Athens,Greece,False,0,0,1,1,0.0
+2004,Syria,Athens,Greece,False,0,0,1,1,0.0
+2004,Trinidad and Tobago,Athens,Greece,False,0,0,1,1,0.0
+2008,China,Beijing,China,False,48,22,30,100,0.0
+2008,United States,Beijing,China,False,36,39,37,112,0.0
+2008,Russia,Beijing,China,False,24,13,23,60,0.0
+2008,Great Britain,Beijing,China,False,19,13,19,51,0.0
+2008,Germany,Beijing,China,False,16,11,14,41,0.0
+2008,Australia,Beijing,China,False,14,15,17,46,0.0
+2008,South Korea,Beijing,China,False,13,11,8,32,0.0
+2008,Japan,Beijing,China,False,9,8,8,25,0.0
+2008,Italy,Beijing,China,False,8,9,10,27,0.0
+2008,France,Beijing,China,False,7,16,20,43,0.0
+2008,Netherlands,Beijing,China,False,7,5,4,16,0.0
+2008,Ukraine,Beijing,China,False,7,4,11,22,0.0
+2008,Kenya,Beijing,China,False,6,4,6,16,0.0
+2008,Spain,Beijing,China,False,5,11,3,19,0.0
+2008,Jamaica,Beijing,China,False,5,4,2,11,0.0
+2008,Poland,Beijing,China,False,4,5,2,11,0.0
+2008,Ethiopia,Beijing,China,False,4,2,1,7,0.0
+2008,Romania,Beijing,China,False,4,1,4,9,0.0
+2008,Cuba,Beijing,China,False,3,10,17,30,0.0
+2008,Canada,Beijing,China,False,3,9,8,20,0.0
+2008,Hungary,Beijing,China,False,3,5,2,10,0.0
+2008,Norway,Beijing,China,False,3,5,1,9,0.0
+2008,Brazil,Beijing,China,False,3,4,10,17,0.0
+2008,Belarus,Beijing,China,False,3,4,7,14,0.0
+2008,Czech Republic,Beijing,China,False,3,3,1,7,0.0
+2008,Slovakia,Beijing,China,False,3,3,0,6,0.0
+2008,New Zealand,Beijing,China,False,3,2,4,9,0.0
+2008,Georgia,Beijing,China,False,3,2,2,7,0.0
+2008,Kazakhstan,Beijing,China,False,2,3,4,9,0.0
+2008,Denmark,Beijing,China,False,2,2,3,7,0.0
+2008,North Korea,Beijing,China,False,2,2,2,6,0.0
+2008,Thailand,Beijing,China,False,2,2,2,6,0.0
+2008,Mongolia,Beijing,China,False,2,2,0,4,0.0
+2008,Switzerland,Beijing,China,False,2,1,4,7,0.0
+2008,Argentina,Beijing,China,False,2,0,4,6,0.0
+2008,Mexico,Beijing,China,False,2,0,2,4,0.0
+2008,Belgium,Beijing,China,False,2,0,0,2,0.0
+2008,Zimbabwe,Beijing,China,False,1,3,0,4,0.0
+2008,Slovenia,Beijing,China,False,1,2,2,5,0.0
+2008,Azerbaijan,Beijing,China,False,1,1,4,6,0.0
+2008,Indonesia,Beijing,China,False,1,1,4,6,0.0
+2008,Bulgaria,Beijing,China,False,1,1,3,5,0.0
+2008,Turkey,Beijing,China,False,1,1,3,5,0.0
+2008,Chinese Taipei,Beijing,China,False,1,1,2,4,0.0
+2008,Finland,Beijing,China,False,1,1,2,4,0.0
+2008,Latvia,Beijing,China,False,1,1,1,3,0.0
+2008,Dominican Republic,Beijing,China,False,1,1,0,2,0.0
+2008,Estonia,Beijing,China,False,1,1,0,2,0.0
+2008,Portugal,Beijing,China,False,1,1,0,2,0.0
+2008,Trinidad and Tobago,Beijing,China,False,1,1,0,2,0.0
+2008,India,Beijing,China,False,1,0,2,3,0.0
+2008,Iran,Beijing,China,False,1,0,1,2,0.0
+2008,Cameroon,Beijing,China,False,1,0,0,1,0.0
+2008,Panama,Beijing,China,False,1,0,0,1,0.0
+2008,Tunisia,Beijing,China,False,1,0,0,1,0.0
+2008,Sweden,Beijing,China,False,0,4,1,5,0.0
+2008,Lithuania,Beijing,China,False,0,3,2,5,0.0
+2008,Nigeria,Beijing,China,False,0,3,2,5,0.0
+2008,Croatia,Beijing,China,False,0,2,3,5,0.0
+2008,Colombia,Beijing,China,False,0,2,1,3,0.0
+2008,Greece,Beijing,China,False,0,2,1,3,0.0
+2008,Armenia,Beijing,China,False,0,1,4,5,0.0
+2008,Uzbekistan,Beijing,China,False,0,1,3,4,0.0
+2008,Austria,Beijing,China,False,0,1,2,3,0.0
+2008,Ireland,Beijing,China,False,0,1,2,3,0.0
+2008,Kyrgyzstan,Beijing,China,False,0,1,2,3,0.0
+2008,Serbia,Beijing,China,False,0,1,2,3,0.0
+2008,Algeria,Beijing,China,False,0,1,1,2,0.0
+2008,Bahamas,Beijing,China,False,0,1,1,2,0.0
+2008,Morocco,Beijing,China,False,0,1,1,2,0.0
+2008,Tajikistan,Beijing,China,False,0,1,1,2,0.0
+2008,Chile,Beijing,China,False,0,1,0,1,0.0
+2008,Ecuador,Beijing,China,False,0,1,0,1,0.0
+2008,Iceland,Beijing,China,False,0,1,0,1,0.0
+2008,Malaysia,Beijing,China,False,0,1,0,1,0.0
+2008,Samoa,Beijing,China,False,0,1,0,1,0.0
+2008,Singapore,Beijing,China,False,0,1,0,1,0.0
+2008,South Africa,Beijing,China,False,0,1,0,1,0.0
+2008,Sudan,Beijing,China,False,0,1,0,1,0.0
+2008,Vietnam,Beijing,China,False,0,1,0,1,0.0
+2008,Egypt,Beijing,China,False,0,0,2,2,0.0
+2008,Afghanistan,Beijing,China,False,0,0,1,1,0.0
+2008,Israel,Beijing,China,False,0,0,1,1,0.0
+2008,Mauritius,Beijing,China,False,0,0,1,1,0.0
+2008,Moldova,Beijing,China,False,0,0,1,1,0.0
+2008,Togo,Beijing,China,False,0,0,1,1,0.0
+2008,Venezuela,Beijing,China,False,0,0,1,1,0.0
+2012,United States,London,Great Britain,False,48,26,30,104,0.0
+2012,China,London,Great Britain,False,39,31,22,92,0.0
+2012,Great Britain,London,Great Britain,False,29,18,18,65,0.0
+2012,Russia,London,Great Britain,False,18,21,26,65,0.0
+2012,South Korea,London,Great Britain,False,13,9,9,31,0.0
+2012,Germany,London,Great Britain,False,11,20,13,44,0.0
+2012,France,London,Great Britain,False,11,11,13,35,0.0
+2012,Australia,London,Great Britain,False,8,15,12,35,0.0
+2012,Italy,London,Great Britain,False,8,9,11,28,0.0
+2012,Hungary,London,Great Britain,False,8,4,6,18,0.0
+2012,Japan,London,Great Britain,False,7,14,17,38,0.0
+2012,Iran,London,Great Britain,False,7,5,1,13,0.0
+2012,Netherlands,London,Great Britain,False,6,6,8,20,0.0
+2012,New Zealand,London,Great Britain,False,6,2,5,13,0.0
+2012,Ukraine,London,Great Britain,False,5,4,10,19,0.0
+2012,Cuba,London,Great Britain,False,5,3,7,15,0.0
+2012,Spain,London,Great Britain,False,4,10,6,20,0.0
+2012,Jamaica,London,Great Britain,False,4,5,4,13,0.0
+2012,Czech Republic,London,Great Britain,False,4,4,3,11,0.0
+2012,South Africa,London,Great Britain,False,4,1,1,6,0.0
+2012,North Korea,London,Great Britain,False,4,0,2,6,0.0
+2012,Brazil,London,Great Britain,False,3,5,9,17,0.0
+2012,Kazakhstan,London,Great Britain,False,3,2,6,11,0.0
+2012,Poland,London,Great Britain,False,3,2,6,11,0.0
+2012,Ethiopia,London,Great Britain,False,3,2,3,8,0.0
+2012,Croatia,London,Great Britain,False,3,1,2,6,0.0
+2012,Canada,London,Great Britain,False,2,6,10,18,0.0
+2012,Belarus,London,Great Britain,False,2,5,3,10,0.0
+2012,Kenya,London,Great Britain,False,2,4,7,13,0.0
+2012,Denmark,London,Great Britain,False,2,4,3,9,0.0
+2012,Romania,London,Great Britain,False,2,4,1,7,0.0
+2012,Azerbaijan,London,Great Britain,False,2,2,5,9,0.0
+2012,Switzerland,London,Great Britain,False,2,2,0,4,0.0
+2012,Norway,London,Great Britain,False,2,1,1,4,0.0
+2012,Lithuania,London,Great Britain,False,2,0,3,5,0.0
+2012,Tunisia,London,Great Britain,False,2,0,1,3,0.0
+2012,Sweden,London,Great Britain,False,1,4,3,8,0.0
+2012,Colombia,London,Great Britain,False,1,3,5,9,0.0
+2012,Mexico,London,Great Britain,False,1,3,4,8,0.0
+2012,Georgia,London,Great Britain,False,1,2,3,6,0.0
+2012,Ireland,London,Great Britain,False,1,1,4,6,0.0
+2012,Argentina,London,Great Britain,False,1,1,2,4,0.0
+2012,Serbia,London,Great Britain,False,1,1,2,4,0.0
+2012,Slovenia,London,Great Britain,False,1,1,2,4,0.0
+2012,Trinidad and Tobago,London,Great Britain,False,1,1,2,4,0.0
+2012,Turkey,London,Great Britain,False,1,1,1,3,0.0
+2012,Dominican Republic,London,Great Britain,False,1,1,0,2,0.0
+2012,Chinese Taipei,London,Great Britain,False,1,0,1,2,0.0
+2012,Latvia,London,Great Britain,False,1,0,1,2,0.0
+2012,Algeria,London,Great Britain,False,1,0,0,1,0.0
+2012,Bahamas,London,Great Britain,False,1,0,0,1,0.0
+2012,Bahrain,London,Great Britain,False,1,0,0,1,0.0
+2012,Grenada,London,Great Britain,False,1,0,0,1,0.0
+2012,Uganda,London,Great Britain,False,1,0,0,1,0.0
+2012,Venezuela,London,Great Britain,False,1,0,0,1,0.0
+2012,Egypt,London,Great Britain,False,0,3,1,4,0.0
+2012,India,London,Great Britain,False,0,2,4,6,0.0
+2012,Mongolia,London,Great Britain,False,0,2,3,5,0.0
+2012,Thailand,London,Great Britain,False,0,2,2,4,0.0
+2012,Bulgaria,London,Great Britain,False,0,2,1,3,0.0
+2012,Finland,London,Great Britain,False,0,2,1,3,0.0
+2012,Indonesia,London,Great Britain,False,0,2,1,3,0.0
+2012,Slovakia,London,Great Britain,False,0,1,3,4,0.0
+2012,Belgium,London,Great Britain,False,0,1,2,3,0.0
+2012,Armenia,London,Great Britain,False,0,1,1,2,0.0
+2012,Estonia,London,Great Britain,False,0,1,1,2,0.0
+2012,Malaysia,London,Great Britain,False,0,1,1,2,0.0
+2012,Puerto Rico,London,Great Britain,False,0,1,1,2,0.0
+2012,Qatar,London,Great Britain,False,0,1,1,2,0.0
+2012,Botswana,London,Great Britain,False,0,1,0,1,0.0
+2012,Cyprus,London,Great Britain,False,0,1,0,1,0.0
+2012,Gabon,London,Great Britain,False,0,1,0,1,0.0
+2012,Guatemala,London,Great Britain,False,0,1,0,1,0.0
+2012,Montenegro,London,Great Britain,False,0,1,0,1,0.0
+2012,Portugal,London,Great Britain,False,0,1,0,1,0.0
+2012,Uzbekistan,London,Great Britain,False,0,0,3,3,0.0
+2012,Greece,London,Great Britain,False,0,0,2,2,0.0
+2012,Singapore,London,Great Britain,False,0,0,2,2,0.0
+2012,Afghanistan,London,Great Britain,False,0,0,1,1,0.0
+2012,Cameroon,London,Great Britain,False,0,0,1,1,0.0
+2012,Hong Kong,London,Great Britain,False,0,0,1,1,0.0
+2012,Kuwait,London,Great Britain,False,0,0,1,1,0.0
+2012,Morocco,London,Great Britain,False,0,0,1,1,0.0
+2012,Saudi Arabia,London,Great Britain,False,0,0,1,1,0.0
+2012,Tajikistan,London,Great Britain,False,0,0,1,1,0.0
+2012,Vietnam,London,Great Britain,False,0,0,1,1,0.0
+2016,United States,Rio de Janeiro,Brazil,False,46,37,38,121,0.0
+2016,Great Britain,Rio de Janeiro,Brazil,False,27,23,17,67,0.0
+2016,China,Rio de Janeiro,Brazil,False,26,18,26,70,0.0
+2016,Russia,Rio de Janeiro,Brazil,False,19,17,20,56,0.0
+2016,Germany,Rio de Janeiro,Brazil,False,17,10,15,42,0.0
+2016,Japan,Rio de Janeiro,Brazil,False,12,8,21,41,0.0
+2016,France,Rio de Janeiro,Brazil,False,10,18,14,42,0.0
+2016,South Korea,Rio de Janeiro,Brazil,False,9,3,9,21,0.0
+2016,Italy,Rio de Janeiro,Brazil,False,8,12,8,28,0.0
+2016,Australia,Rio de Janeiro,Brazil,False,8,11,10,29,0.0
+2016,Netherlands,Rio de Janeiro,Brazil,False,8,7,4,19,0.0
+2016,Hungary,Rio de Janeiro,Brazil,False,8,3,4,15,0.0
+2016,Brazil,Rio de Janeiro,Brazil,False,7,6,6,19,0.0
+2016,Spain,Rio de Janeiro,Brazil,False,7,4,6,17,0.0
+2016,Kenya,Rio de Janeiro,Brazil,False,6,6,1,13,0.0
+2016,Jamaica,Rio de Janeiro,Brazil,False,6,3,2,11,0.0
+2016,Croatia,Rio de Janeiro,Brazil,False,5,3,2,10,0.0
+2016,Cuba,Rio de Janeiro,Brazil,False,5,2,4,11,0.0
+2016,New Zealand,Rio de Janeiro,Brazil,False,4,9,5,18,0.0
+2016,Canada,Rio de Janeiro,Brazil,False,4,3,15,22,0.0
+2016,Uzbekistan,Rio de Janeiro,Brazil,False,4,2,7,13,0.0
+2016,Colombia,Rio de Janeiro,Brazil,False,3,2,3,8,0.0
+2016,Switzerland,Rio de Janeiro,Brazil,False,3,2,2,7,0.0
+2016,Iran,Rio de Janeiro,Brazil,False,3,1,4,8,0.0
+2016,Greece,Rio de Janeiro,Brazil,False,3,1,2,6,0.0
+2016,Argentina,Rio de Janeiro,Brazil,False,3,1,0,4,0.0
+2016,Denmark,Rio de Janeiro,Brazil,False,2,6,7,15,0.0
+2016,Sweden,Rio de Janeiro,Brazil,False,2,6,3,11,0.0
+2016,South Africa,Rio de Janeiro,Brazil,False,2,6,2,10,0.0
+2016,Kazakhstan,Rio de Janeiro,Brazil,False,2,5,10,17,0.0
+2016,Ukraine,Rio de Janeiro,Brazil,False,2,5,4,11,0.0
+2016,Serbia,Rio de Janeiro,Brazil,False,2,4,2,8,0.0
+2016,Poland,Rio de Janeiro,Brazil,False,2,3,6,11,0.0
+2016,North Korea,Rio de Janeiro,Brazil,False,2,3,2,7,0.0
+2016,Belgium,Rio de Janeiro,Brazil,False,2,2,2,6,0.0
+2016,Thailand,Rio de Janeiro,Brazil,False,2,2,2,6,0.0
+2016,Slovakia,Rio de Janeiro,Brazil,False,2,2,0,4,0.0
+2016,Georgia,Rio de Janeiro,Brazil,False,2,1,4,7,0.0
+2016,Azerbaijan,Rio de Janeiro,Brazil,False,1,7,10,18,0.0
+2016,Belarus,Rio de Janeiro,Brazil,False,1,4,4,9,0.0
+2016,Turkey,Rio de Janeiro,Brazil,False,1,3,4,8,0.0
+2016,Armenia,Rio de Janeiro,Brazil,False,1,3,0,4,0.0
+2016,Czech Republic,Rio de Janeiro,Brazil,False,1,2,7,10,0.0
+2016,Ethiopia,Rio de Janeiro,Brazil,False,1,2,5,8,0.0
+2016,Slovenia,Rio de Janeiro,Brazil,False,1,2,1,4,0.0
+2016,Indonesia,Rio de Janeiro,Brazil,False,1,2,0,3,0.0
+2016,Romania,Rio de Janeiro,Brazil,False,1,1,2,4,0.0
+2016,Bahrain,Rio de Janeiro,Brazil,False,1,1,0,2,0.0
+2016,Vietnam,Rio de Janeiro,Brazil,False,1,1,0,2,0.0
+2016,Chinese Taipei,Rio de Janeiro,Brazil,False,1,0,2,3,0.0
+2016,Bahamas,Rio de Janeiro,Brazil,False,1,0,1,2,0.0
+2016,Independent Olympic Athletes,Rio de Janeiro,Brazil,False,1,0,1,2,0.0
+2016,Ivory Coast,Rio de Janeiro,Brazil,False,1,0,1,2,0.0
+2016,Fiji,Rio de Janeiro,Brazil,False,1,0,0,1,0.0
+2016,Jordan,Rio de Janeiro,Brazil,False,1,0,0,1,0.0
+2016,Kosovo,Rio de Janeiro,Brazil,False,1,0,0,1,0.0
+2016,Puerto Rico,Rio de Janeiro,Brazil,False,1,0,0,1,0.0
+2016,Singapore,Rio de Janeiro,Brazil,False,1,0,0,1,0.0
+2016,Tajikistan,Rio de Janeiro,Brazil,False,1,0,0,1,0.0
+2016,Malaysia,Rio de Janeiro,Brazil,False,0,4,1,5,0.0
+2016,Mexico,Rio de Janeiro,Brazil,False,0,3,2,5,0.0
+2016,Venezuela,Rio de Janeiro,Brazil,False,0,2,1,3,0.0
+2016,Algeria,Rio de Janeiro,Brazil,False,0,2,0,2,0.0
+2016,Ireland,Rio de Janeiro,Brazil,False,0,2,0,2,0.0
+2016,Lithuania,Rio de Janeiro,Brazil,False,0,1,3,4,0.0
+2016,Bulgaria,Rio de Janeiro,Brazil,False,0,1,2,3,0.0
+2016,India,Rio de Janeiro,Brazil,False,0,1,1,2,0.0
+2016,Mongolia,Rio de Janeiro,Brazil,False,0,1,1,2,0.0
+2016,Burundi,Rio de Janeiro,Brazil,False,0,1,0,1,0.0
+2016,Grenada,Rio de Janeiro,Brazil,False,0,1,0,1,0.0
+2016,Niger,Rio de Janeiro,Brazil,False,0,1,0,1,0.0
+2016,Philippines,Rio de Janeiro,Brazil,False,0,1,0,1,0.0
+2016,Qatar,Rio de Janeiro,Brazil,False,0,1,0,1,0.0
+2016,Norway,Rio de Janeiro,Brazil,False,0,0,4,4,0.0
+2016,Egypt,Rio de Janeiro,Brazil,False,0,0,3,3,0.0
+2016,Tunisia,Rio de Janeiro,Brazil,False,0,0,3,3,0.0
+2016,Israel,Rio de Janeiro,Brazil,False,0,0,2,2,0.0
+2016,Austria,Rio de Janeiro,Brazil,False,0,0,1,1,0.0
+2016,Dominican Republic,Rio de Janeiro,Brazil,False,0,0,1,1,0.0
+2016,Estonia,Rio de Janeiro,Brazil,False,0,0,1,1,0.0
+2016,Finland,Rio de Janeiro,Brazil,False,0,0,1,1,0.0
+2016,Morocco,Rio de Janeiro,Brazil,False,0,0,1,1,0.0
+2016,Nigeria,Rio de Janeiro,Brazil,False,0,0,1,1,0.0
+2016,Portugal,Rio de Janeiro,Brazil,False,0,0,1,1,0.0
+2016,Trinidad and Tobago,Rio de Janeiro,Brazil,False,0,0,1,1,0.0
+2016,United Arab Emirates,Rio de Janeiro,Brazil,False,0,0,1,1,0.0
+2020,United States,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,39,41,33,113,0.0
+2020,China,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,38,32,19,89,0.0
+2020,Japan,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,27,14,17,58,0.0
+2020,Great Britain,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,22,20,22,64,0.0
+2020,ROC,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,20,28,23,71,0.0
+2020,Australia,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,17,7,22,46,0.0
+2020,Netherlands,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,10,12,14,36,0.0
+2020,France,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,10,12,11,33,0.0
+2020,Germany,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,10,11,16,37,0.0
+2020,Italy,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,10,10,20,40,0.0
+2020,Canada,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,7,7,10,24,0.0
+2020,Brazil,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,7,6,8,21,0.0
+2020,New Zealand,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,7,6,7,20,0.0
+2020,Cuba,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,7,3,5,15,0.0
+2020,Hungary,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,6,7,7,20,0.0
+2020,South Korea,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,6,4,10,20,0.0
+2020,Poland,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,4,5,5,14,0.0
+2020,Czech Republic,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,4,4,3,11,0.0
+2020,Kenya,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,4,4,2,10,0.0
+2020,Norway,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,4,2,2,8,0.0
+2020,Jamaica,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,4,1,4,9,0.0
+2020,Spain,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,3,8,6,17,0.0
+2020,Sweden,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,3,6,0,9,0.0
+2020,Switzerland,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,3,4,6,13,0.0
+2020,Denmark,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,3,4,4,11,0.0
+2020,Croatia,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,3,3,2,8,0.0
+2020,Iran,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,3,2,2,7,0.0
+2020,Serbia,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,3,1,5,9,0.0
+2020,Belgium,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,3,1,3,7,0.0
+2020,Bulgaria,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,3,1,2,6,0.0
+2020,Slovenia,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,3,1,1,5,0.0
+2020,Uzbekistan,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,3,0,2,5,0.0
+2020,Georgia,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,2,5,1,8,0.0
+2020,Chinese Taipei,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,2,4,6,12,0.0
+2020,Turkey,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,2,2,9,13,0.0
+2020,Greece,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,2,1,1,4,0.0
+2020,Uganda,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,2,1,1,4,0.0
+2020,Ecuador,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,2,1,0,3,0.0
+2020,Ireland,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,2,0,2,4,0.0
+2020,Israel,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,2,0,2,4,0.0
+2020,Qatar,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,2,0,1,3,0.0
+2020,Bahamas,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,2,0,0,2,0.0
+2020,Kosovo,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,2,0,0,2,0.0
+2020,Ukraine,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,1,6,12,19,0.0
+2020,Belarus,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,1,3,3,7,0.0
+2020,Romania,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,1,3,0,4,0.0
+2020,Venezuela,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,1,3,0,4,0.0
+2020,India,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,1,2,4,7,0.0
+2020,Hong Kong,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,1,2,3,6,0.0
+2020,Philippines,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,1,2,1,4,0.0
+2020,Slovakia,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,1,2,1,4,0.0
+2020,South Africa,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,1,2,0,3,0.0
+2020,Austria,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,1,1,5,7,0.0
+2020,Egypt,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,1,1,4,6,0.0
+2020,Indonesia,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,1,1,3,5,0.0
+2020,Ethiopia,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,1,1,2,4,0.0
+2020,Portugal,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,1,1,2,4,0.0
+2020,Tunisia,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,1,1,0,2,0.0
+2020,Estonia,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,1,0,1,2,0.0
+2020,Fiji,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,1,0,1,2,0.0
+2020,Latvia,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,1,0,1,2,0.0
+2020,Thailand,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,1,0,1,2,0.0
+2020,Bermuda,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,1,0,0,1,0.0
+2020,Morocco,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,1,0,0,1,0.0
+2020,Puerto Rico,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,1,0,0,1,0.0
+2020,Colombia,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,4,1,5,0.0
+2020,Azerbaijan,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,3,4,7,0.0
+2020,Dominican Republic,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,3,2,5,0.0
+2020,Armenia,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,2,2,4,0.0
+2020,Kyrgyzstan,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,2,1,3,0.0
+2020,Mongolia,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,1,3,4,0.0
+2020,Argentina,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,1,2,3,0.0
+2020,San Marino,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,1,2,3,0.0
+2020,Jordan,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,1,1,2,0.0
+2020,Malaysia,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,1,1,2,0.0
+2020,Nigeria,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,1,1,2,0.0
+2020,Bahrain,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,1,0,1,0.0
+2020,Lithuania,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,1,0,1,0.0
+2020,Namibia,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,1,0,1,0.0
+2020,North Macedonia,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,1,0,1,0.0
+2020,Saudi Arabia,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,1,0,1,0.0
+2020,Turkmenistan,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,1,0,1,0.0
+2020,Kazakhstan,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,0,8,8,0.0
+2020,Mexico,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,0,4,4,0.0
+2020,Finland,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,0,2,2,0.0
+2020,Botswana,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,0,1,1,0.0
+2020,Burkina Faso,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,0,1,1,0.0
+2020,Ghana,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,0,1,1,0.0
+2020,Grenada,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,0,1,1,0.0
+2020,Ivory Coast,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,0,1,1,0.0
+2020,Kuwait,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,0,1,1,0.0
+2020,Moldova,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,0,1,1,0.0
+2020,Syria,Tokyo,Japan (postponed to 2021 due to the coronavirus pandemic),False,0,0,1,1,0.0
+2024,United States,Paris,France,False,40,44,42,126,0.0
+2024,China,Paris,France,False,40,27,24,91,0.0
+2024,Japan,Paris,France,False,20,12,13,45,0.0
+2024,Australia,Paris,France,False,18,19,16,53,0.0
+2024,France,Paris,France,False,16,26,22,64,0.0
+2024,Netherlands,Paris,France,False,15,7,12,34,0.0
+2024,Great Britain,Paris,France,False,14,22,29,65,0.0
+2024,South Korea,Paris,France,False,13,9,10,32,0.0
+2024,Italy,Paris,France,False,12,13,15,40,0.0
+2024,Germany,Paris,France,False,12,13,8,33,0.0
+2024,New Zealand,Paris,France,False,10,7,3,20,0.0
+2024,Canada,Paris,France,False,9,7,11,27,0.0
+2024,Uzbekistan,Paris,France,False,8,2,3,13,0.0
+2024,Hungary,Paris,France,False,6,7,6,19,0.0
+2024,Spain,Paris,France,False,5,4,9,18,0.0
+2024,Sweden,Paris,France,False,4,4,3,11,0.0
+2024,Kenya,Paris,France,False,4,2,5,11,0.0
+2024,Norway,Paris,France,False,4,1,3,8,0.0
+2024,Ireland,Paris,France,False,4,0,3,7,0.0
+2024,Brazil,Paris,France,False,3,7,10,20,0.0
+2024,Iran,Paris,France,False,3,6,3,12,0.0
+2024,Ukraine,Paris,France,False,3,5,4,12,0.0
+2024,Romania,Paris,France,False,3,4,2,9,0.0
+2024,Georgia,Paris,France,False,3,3,1,7,0.0
+2024,Belgium,Paris,France,False,3,1,6,10,0.0
+2024,Bulgaria,Paris,France,False,3,1,3,7,0.0
+2024,Serbia,Paris,France,False,3,1,1,5,0.0
+2024,Czech Republic,Paris,France,False,3,0,2,5,0.0
+2024,Denmark,Paris,France,False,2,2,5,9,0.0
+2024,Azerbaijan,Paris,France,False,2,2,3,7,0.0
+2024,Croatia,Paris,France,False,2,2,3,7,0.0
+2024,Cuba,Paris,France,False,2,1,6,9,0.0
+2024,Bahrain,Paris,France,False,2,1,1,4,0.0
+2024,Slovenia,Paris,France,False,2,1,0,3,0.0
+2024,Chinese Taipei,Paris,France,False,2,0,5,7,0.0
+2024,Austria,Paris,France,False,2,0,3,5,0.0
+2024,Hong Kong,Paris,France,False,2,0,2,4,0.0
+2024,Philippines,Paris,France,False,2,0,2,4,0.0
+2024,Algeria,Paris,France,False,2,0,1,3,0.0
+2024,Indonesia,Paris,France,False,2,0,1,3,0.0
+2024,Israel,Paris,France,False,1,5,1,7,0.0
+2024,Poland,Paris,France,False,1,4,5,10,0.0
+2024,Kazakhstan,Paris,France,False,1,3,3,7,0.0
+2024,Jamaica,Paris,France,False,1,3,2,6,0.0
+2024,South Africa,Paris,France,False,1,3,2,6,0.0
+2024,Thailand,Paris,France,False,1,3,2,6,0.0
+2024,Ethiopia,Paris,France,False,1,3,0,4,0.0
+2024,Switzerland,Paris,France,False,1,2,5,8,0.0
+2024,Ecuador,Paris,France,False,1,2,2,5,0.0
+2024,Portugal,Paris,France,False,1,2,1,4,0.0
+2024,Greece,Paris,France,False,1,1,6,8,0.0
+2024,Argentina,Paris,France,False,1,1,1,3,0.0
+2024,Egypt,Paris,France,False,1,1,1,3,0.0
+2024,Tunisia,Paris,France,False,1,1,1,3,0.0
+2024,Botswana,Paris,France,False,1,1,0,2,0.0
+2024,Chile,Paris,France,False,1,1,0,2,0.0
+2024,Saint Lucia,Paris,France,False,1,1,0,2,0.0
+2024,Uganda,Paris,France,False,1,1,0,2,0.0
+2024,Dominican Republic,Paris,France,False,1,0,2,3,0.0
+2024,Guatemala,Paris,France,False,1,0,1,2,0.0
+2024,Morocco,Paris,France,False,1,0,1,2,0.0
+2024,Dominica,Paris,France,False,1,0,0,1,0.0
+2024,Pakistan,Paris,France,False,1,0,0,1,0.0
+2024,Turkey,Paris,France,False,0,3,5,8,0.0
+2024,Mexico,Paris,France,False,0,3,2,5,0.0
+2024,Armenia,Paris,France,False,0,3,1,4,0.0
+2024,Colombia,Paris,France,False,0,3,1,4,0.0
+2024,Kyrgyzstan,Paris,France,False,0,2,4,6,0.0
+2024,North Korea,Paris,France,False,0,2,4,6,0.0
+2024,Lithuania,Paris,France,False,0,2,2,4,0.0
+2024,India,Paris,France,False,0,1,5,6,0.0
+2024,Moldova,Paris,France,False,0,1,3,4,0.0
+2024,Kosovo,Paris,France,False,0,1,1,2,0.0
+2024,Cyprus,Paris,France,False,0,1,0,1,0.0
+2024,Fiji,Paris,France,False,0,1,0,1,0.0
+2024,Jordan,Paris,France,False,0,1,0,1,0.0
+2024,Mongolia,Paris,France,False,0,1,0,1,0.0
+2024,Panama,Paris,France,False,0,1,0,1,0.0
+2024,Tajikistan,Paris,France,False,0,0,3,3,0.0
+2024,Albania,Paris,France,False,0,0,2,2,0.0
+2024,Grenada,Paris,France,False,0,0,2,2,0.0
+2024,Malaysia,Paris,France,False,0,0,2,2,0.0
+2024,Puerto Rico,Paris,France,False,0,0,2,2,0.0
+2024,Cabo Verde,Paris,France,False,0,0,1,1,0.0
+2024,Ivory Coast,Paris,France,False,0,0,1,1,0.0
+2024,Peru,Paris,France,False,0,0,1,1,0.0
+2024,Qatar,Paris,France,False,0,0,1,1,0.0
+2024,Refugee Olympic Team,Paris,France,False,0,0,1,1,0.0
+2024,Singapore,Paris,France,False,0,0,1,1,0.0
+2024,Slovakia,Paris,France,False,0,0,1,1,0.0
+2024,Zambia,Paris,France,False,0,0,1,1,0.0

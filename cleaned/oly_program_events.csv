@@ -1,0 +1,435 @@
+Sport,Discipline,Discipline_Code,Year,Num_Events,Total_Events_Year
+Aquatics,Swimming,SWM,1896,4,167
+Athletics,Athletics,ATH,1896,12,167
+Cycling,Road,CRD,1896,1,167
+Cycling,Track,CTR,1896,5,167
+Fencing,Fencing,FEN,1896,3,167
+Gymnastics,Artistic,GAR,1896,8,167
+Rowing,Rowing,ROW,1896,30,167
+Sailing,Sailing,SAL,1896,30,167
+Shooting,Shooting,SHO,1896,5,167
+Tennis,Tennis,TEN,1896,2,167
+Weightlifting,Weightlifting,WLF,1896,2,167
+Wrestling,Greco-Roman,WRG,1896,1,167
+Total events,Total events,Total events,1896,43,167
+Total disciplines,Total disciplines,Total disciplines,1896,10,167
+Total sports,Total sports,Total sports,1896,11,167
+Aquatics,Swimming,SWM,1900,7,236
+Aquatics,Water Polo,WPO,1900,1,236
+Archery,Archery,ARC,1900,7,236
+Athletics,Athletics,ATH,1900,23,236
+Basque Pelota,Basque Pelota,PEL,1900,1,236
+Cricket,Cricket,CKT,1900,1,236
+Croquet,Croquet,CQT,1900,3,236
+Cycling,Track,CTR,1900,3,236
+Equestrian,Jumping,EJP,1900,3,236
+Equestrian,Driving,EDV,1900,2,236
+Fencing,Fencing,FEN,1900,7,236
+Football,Football,FBL,1900,1,236
+Golf,Golf,GLF,1900,2,236
+Gymnastics,Artistic,GAR,1900,1,236
+Polo,Polo,POL,1900,1,236
+Rowing,Rowing,ROW,1900,5,236
+Rugby,Union,RUG,1900,1,236
+Sailing,Sailing,SAL,1900,13,236
+Shooting,Shooting,SHO,1900,8,236
+Tennis,Tennis,TEN,1900,4,236
+Tug of War,Tug of War,TOW,1900,1,236
+Weightlifting,Weightlifting,WLF,1900,2,236
+Total events,Total events,Total events,1900,97,236
+Total disciplines,Total disciplines,Total disciplines,1900,22,236
+Total sports,Total sports,Total sports,1900,20,236
+Aquatics,Diving,DIV,1904,2,224
+Aquatics,Swimming,SWM,1904,9,224
+Aquatics,Water Polo,WPO,1904,1,224
+Archery,Archery,ARC,1904,6,224
+Athletics,Athletics,ATH,1904,25,224
+Boxing,Boxing,BOX,1904,7,224
+Cycling,Track,CTR,1904,7,224
+Fencing,Fencing,FEN,1904,5,224
+Football,Football,FBL,1904,1,224
+Golf,Golf,GLF,1904,2,224
+Gymnastics,Artistic,GAR,1904,11,224
+Lacrosse,Field,LAX,1904,1,224
+Roque,Roque,,1904,1,224
+Rowing,Rowing,ROW,1904,5,224
+Tennis,Tennis,TEN,1904,2,224
+Tug of War,Tug of War,TOW,1904,1,224
+Weightlifting,Weightlifting,WLF,1904,2,224
+Wrestling,Freestyle,WRF,1904,7,224
+Total events,Total events,Total events,1904,95,224
+Total disciplines,Total disciplines,Total disciplines,1904,18,224
+Total sports,Total sports,Total sports,1904,16,224
+Aquatics,Diving,DIV,1908,2,267
+Aquatics,Swimming,SWM,1908,6,267
+Aquatics,Water Polo,WPO,1908,1,267
+Archery,Archery,ARC,1908,3,267
+Athletics,Athletics,ATH,1908,26,267
+Boxing,Boxing,BOX,1908,5,267
+Cycling,Track,CTR,1908,7,267
+Fencing,Fencing,FEN,1908,4,267
+Field hockey,Field hockey,HOC,1908,1,267
+Football,Football,FBL,1908,1,267
+Gymnastics,Artistic,GAR,1908,2,267
+Jeu de Paume,Jeu de Paume,,1908,1,267
+Lacrosse,Field,LAX,1908,1,267
+Polo,Polo,POL,1908,1,267
+Rackets,Rackets,RQT,1908,2,267
+Rowing,Rowing,ROW,1908,4,267
+Rugby,Union,RUG,1908,1,267
+Sailing,Sailing,SAL,1908,4,267
+Shooting,Shooting,SHO,1908,15,267
+Tennis,Tennis,TEN,1908,6,267
+Tug of War,Tug of War,TOW,1908,1,267
+Water Motorsports,,PBT,1908,3,267
+Wrestling,Freestyle,WRF,1908,5,267
+Wrestling,Greco-Roman,WRG,1908,4,267
+Skating,Figure,FSK,1908,4,267
+Total events,Total events,Total events,1908,110,267
+Total disciplines,Total disciplines,Total disciplines,1908,25,267
+Total sports,Total sports,Total sports,1908,22,267
+Aquatics,Diving,DIV,1912,4,236
+Aquatics,Swimming,SWM,1912,9,236
+Aquatics,Water Polo,WPO,1912,1,236
+Athletics,Athletics,ATH,1912,30,236
+Cycling,Road,CRD,1912,2,236
+Equestrian,Dressage,EDR,1912,1,236
+Equestrian,Eventing,EVE,1912,2,236
+Equestrian,Jumping,EJP,1912,2,236
+Fencing,Fencing,FEN,1912,5,236
+Football,Football,FBL,1912,1,236
+Gymnastics,Artistic,GAR,1912,4,236
+Modern Pentathlon,,MPN,1912,1,236
+Rowing,Rowing,ROW,1912,4,236
+Sailing,Sailing,SAL,1912,4,236
+Shooting,Shooting,SHO,1912,18,236
+Tennis,Tennis,TEN,1912,8,236
+Tug of War,Tug of War,TOW,1912,1,236
+Wrestling,Greco-Roman,WRG,1912,5,236
+Total events,Total events,Total events,1912,102,236
+Total disciplines,Total disciplines,Total disciplines,1912,18,236
+Total sports,Total sports,Total sports,1912,14,236
+Aquatics,Diving,DIV,1920,5,363
+Aquatics,Swimming,SWM,1920,10,363
+Aquatics,Water Polo,WPO,1920,1,363
+Archery,Archery,ARC,1920,10,363
+Athletics,Athletics,ATH,1920,29,363
+Boxing,Boxing,BOX,1920,8,363
+Cycling,Road,CRD,1920,2,363
+Cycling,Track,CTR,1920,4,363
+Equestrian,Dressage,EDR,1920,1,363
+Equestrian,Eventing,EVE,1920,2,363
+Equestrian,Jumping,EJP,1920,2,363
+Equestrian,Vaulting,EVL,1920,2,363
+Fencing,Fencing,FEN,1920,6,363
+Field hockey,Field hockey,HOC,1920,1,363
+Football,Football,FBL,1920,1,363
+Gymnastics,Artistic,GAR,1920,4,363
+Modern Pentathlon,,MPN,1920,1,363
+Polo,Polo,POL,1920,1,363
+Rowing,Rowing,ROW,1920,5,363
+Rugby,Union,RUG,1920,1,363
+Sailing,Sailing,SAL,1920,14,363
+Shooting,Shooting,SHO,1920,21,363
+Tennis,Tennis,TEN,1920,5,363
+Tug of War,Tug of War,TOW,1920,1,363
+Weightlifting,Weightlifting,WLF,1920,5,363
+Wrestling,Freestyle,WRF,1920,5,363
+Wrestling,Greco-Roman,WRG,1920,5,363
+Skating,Figure,FSK,1920,3,363
+Ice Hockey,Ice Hockey,IHO,1920,1,363
+Total events,Total events,Total events,1920,156,363
+Total disciplines,Total disciplines,Total disciplines,1920,29,363
+Total sports,Total sports,Total sports,1920,22,363
+Aquatics,Diving,DIV,1924,5,392
+Aquatics,Swimming,SWM,1924,11,392
+Aquatics,Water Polo,WPO,1924,1,392
+Athletics,Athletics,ATH,1924,27,392
+Boxing,Boxing,BOX,1924,8,392
+Cycling,Road,CRD,1924,2,392
+Cycling,Track,CTR,1924,4,392
+Equestrian,Dressage,EDR,1924,1,392
+Equestrian,Eventing,EVE,1924,2,392
+Equestrian,Jumping,EJP,1924,2,392
+Fencing,Fencing,FEN,1924,7,392
+Football,Football,FBL,1924,1,392
+Gymnastics,Artistic,GAR,1924,9,392
+Modern Pentathlon,,MPN,1924,1,392
+Polo,Polo,POL,1924,1,392
+Rowing,Rowing,ROW,1924,7,392
+Rugby,Union,RUG,1924,1,392
+Sailing,Sailing,SAL,1924,3,392
+Shooting,Shooting,SHO,1924,10,392
+Tennis,Tennis,TEN,1924,5,392
+Weightlifting,Weightlifting,WLF,1924,5,392
+Wrestling,Freestyle,WRF,1924,7,392
+Wrestling,Greco-Roman,WRG,1924,6,392
+Skating,Figure,FSK,1924,50,392
+Ice Hockey,Ice Hockey,IHO,1924,50,392
+Total events,Total events,Total events,1924,126,392
+Total disciplines,Total disciplines,Total disciplines,1924,23,392
+Total sports,Total sports,Total sports,1924,17,392
+Aquatics,Diving,DIV,1928,4,252
+Aquatics,Swimming,SWM,1928,11,252
+Aquatics,Water Polo,WPO,1928,1,252
+Athletics,Athletics,ATH,1928,27,252
+Boxing,Boxing,BOX,1928,8,252
+Cycling,Road,CRD,1928,2,252
+Cycling,Track,CTR,1928,4,252
+Equestrian,Dressage,EDR,1928,2,252
+Equestrian,Eventing,EVE,1928,2,252
+Equestrian,Jumping,EJP,1928,2,252
+Fencing,Fencing,FEN,1928,7,252
+Field hockey,Field hockey,HOC,1928,1,252
+Football,Football,FBL,1928,1,252
+Gymnastics,Artistic,GAR,1928,8,252
+Modern Pentathlon,,MPN,1928,1,252
+Rowing,Rowing,ROW,1928,7,252
+Sailing,Sailing,SAL,1928,3,252
+Weightlifting,Weightlifting,WLF,1928,5,252
+Wrestling,Freestyle,WRF,1928,7,252
+Wrestling,Greco-Roman,WRG,1928,6,252
+Total events,Total events,Total events,1928,109,252
+Total disciplines,Total disciplines,Total disciplines,1928,20,252
+Total sports,Total sports,Total sports,1928,14,252
+Aquatics,Diving,DIV,1932,4,268
+Aquatics,Swimming,SWM,1932,11,268
+Aquatics,Water Polo,WPO,1932,1,268
+Athletics,Athletics,ATH,1932,29,268
+Boxing,Boxing,BOX,1932,8,268
+Cycling,Road,CRD,1932,2,268
+Cycling,Track,CTR,1932,4,268
+Equestrian,Dressage,EDR,1932,2,268
+Equestrian,Eventing,EVE,1932,2,268
+Equestrian,Jumping,EJP,1932,2,268
+Fencing,Fencing,FEN,1932,7,268
+Field hockey,Field hockey,HOC,1932,1,268
+Gymnastics,Artistic,GAR,1932,11,268
+Modern Pentathlon,,MPN,1932,1,268
+Rowing,Rowing,ROW,1932,7,268
+Sailing,Sailing,SAL,1932,4,268
+Shooting,Shooting,SHO,1932,2,268
+Weightlifting,Weightlifting,WLF,1932,5,268
+Wrestling,Freestyle,WRF,1932,7,268
+Wrestling,Greco-Roman,WRG,1932,7,268
+Total events,Total events,Total events,1932,117,268
+Total disciplines,Total disciplines,Total disciplines,1932,20,268
+Total sports,Total sports,Total sports,1932,14,268
+Aquatics,Diving,DIV,1936,4,302
+Aquatics,Swimming,SWM,1936,11,302
+Aquatics,Water Polo,WPO,1936,1,302
+Athletics,Athletics,ATH,1936,29,302
+Basketball,Basketball,BKB,1936,1,302
+Boxing,Boxing,BOX,1936,8,302
+Canoeing,Sprint,CSP,1936,9,302
+Cycling,Road,CRD,1936,2,302
+Cycling,Track,CTR,1936,4,302
+Equestrian,Dressage,EDR,1936,2,302
+Equestrian,Eventing,EVE,1936,2,302
+Equestrian,Jumping,EJP,1936,2,302
+Fencing,Fencing,FEN,1936,7,302
+Field hockey,Field hockey,HOC,1936,1,302
+Football,Football,FBL,1936,1,302
+Gymnastics,Artistic,GAR,1936,9,302
+Handball,Field,HBL,1936,1,302
+Modern Pentathlon,,MPN,1936,1,302
+Polo,Polo,POL,1936,1,302
+Rowing,Rowing,ROW,1936,7,302
+Sailing,Sailing,SAL,1936,4,302
+Shooting,Shooting,SHO,1936,3,302
+Weightlifting,Weightlifting,WLF,1936,5,302
+Wrestling,Freestyle,WRF,1936,7,302
+Wrestling,Greco-Roman,WRG,1936,7,302
+Total events,Total events,Total events,1936,129,302
+Total disciplines,Total disciplines,Total disciplines,1936,25,302
+Total sports,Total sports,Total sports,1936,19,302
+Aquatics,Diving,DIV,1948,4,312
+Aquatics,Swimming,SWM,1948,11,312
+Aquatics,Water Polo,WPO,1948,1,312
+Athletics,Athletics,ATH,1948,33,312
+Basketball,Basketball,BKB,1948,1,312
+Boxing,Boxing,BOX,1948,8,312
+Canoeing,Sprint,CSP,1948,9,312
+Cycling,Road,CRD,1948,2,312
+Cycling,Track,CTR,1948,4,312
+Equestrian,Dressage,EDR,1948,2,312
+Equestrian,Eventing,EVE,1948,2,312
+Equestrian,Jumping,EJP,1948,2,312
+Fencing,Fencing,FEN,1948,7,312
+Field hockey,Field hockey,HOC,1948,1,312
+Football,Football,FBL,1948,1,312
+Gymnastics,Artistic,GAR,1948,9,312
+Modern Pentathlon,,MPN,1948,1,312
+Rowing,Rowing,ROW,1948,7,312
+Sailing,Sailing,SAL,1948,5,312
+Shooting,Shooting,SHO,1948,4,312
+Weightlifting,Weightlifting,WLF,1948,6,312
+Wrestling,Freestyle,WRF,1948,8,312
+Wrestling,Greco-Roman,WRG,1948,8,312
+Total events,Total events,Total events,1948,136,312
+Total disciplines,Total disciplines,Total disciplines,1948,23,312
+Total sports,Total sports,Total sports,1948,17,312
+Aquatics,Diving,DIV,1952,4,338
+Aquatics,Swimming,SWM,1952,11,338
+Aquatics,Water Polo,WPO,1952,1,338
+Athletics,Athletics,ATH,1952,33,338
+Basketball,Basketball,BKB,1952,1,338
+Boxing,Boxing,BOX,1952,10,338
+Canoeing,Sprint,CSP,1952,9,338
+Cycling,Road,CRD,1952,2,338
+Cycling,Track,CTR,1952,4,338
+Equestrian,Dressage,EDR,1952,2,338
+Equestrian,Eventing,EVE,1952,2,338
+Equestrian,Jumping,EJP,1952,2,338
+Fencing,Fencing,FEN,1952,7,338
+Field hockey,Field hockey,HOC,1952,1,338
+Football,Football,FBL,1952,1,338
+Gymnastics,Artistic,GAR,1952,15,338
+Modern Pentathlon,,MPN,1952,2,338
+Rowing,Rowing,ROW,1952,7,338
+Sailing,Sailing,SAL,1952,5,338
+Shooting,Shooting,SHO,1952,7,338
+Weightlifting,Weightlifting,WLF,1952,7,338
+Wrestling,Freestyle,WRF,1952,8,338
+Wrestling,Greco-Roman,WRG,1952,8,338
+Total events,Total events,Total events,1952,149,338
+Total disciplines,Total disciplines,Total disciplines,1952,23,338
+Total sports,Total sports,Total sports,1952,17,338
+Aquatics,Diving,DIV,1956,4,342
+Aquatics,Swimming,SWM,1956,13,342
+Aquatics,Water Polo,WPO,1956,1,342
+Athletics,Athletics,ATH,1956,33,342
+Basketball,Basketball,BKB,1956,1,342
+Boxing,Boxing,BOX,1956,10,342
+Canoeing,Sprint,CSP,1956,9,342
+Cycling,Road,CRD,1956,2,342
+Cycling,Track,CTR,1956,4,342
+Equestrian,Dressage,EDR,1956,2,342
+Equestrian,Eventing,EVE,1956,2,342
+Equestrian,Jumping,EJP,1956,2,342
+Fencing,Fencing,FEN,1956,7,342
+Field hockey,Field hockey,HOC,1956,1,342
+Football,Football,FBL,1956,1,342
+Gymnastics,Artistic,GAR,1956,15,342
+Modern Pentathlon,,MPN,1956,2,342
+Rowing,Rowing,ROW,1956,7,342
+Sailing,Sailing,SAL,1956,5,342
+Shooting,Shooting,SHO,1956,7,342
+Weightlifting,Weightlifting,WLF,1956,7,342
+Wrestling,Freestyle,WRF,1956,8,342
+Wrestling,Greco-Roman,WRG,1956,8,342
+Total events,Total events,Total events,1956,151,342
+Total disciplines,Total disciplines,Total disciplines,1956,23,342
+Total sports,Total sports,Total sports,1956,17,342
+Aquatics,Diving,DIV,1960,4,340
+Aquatics,Swimming,SWM,1960,15,340
+Aquatics,Water Polo,WPO,1960,1,340
+Athletics,Athletics,ATH,1960,34,340
+Basketball,Basketball,BKB,1960,1,340
+Boxing,Boxing,BOX,1960,10,340
+Canoeing,Sprint,CSP,1960,7,340
+Cycling,Road,CRD,1960,2,340
+Cycling,Track,CTR,1960,4,340
+Equestrian,Dressage,EDR,1960,1,340
+Equestrian,Eventing,EVE,1960,2,340
+Equestrian,Jumping,EJP,1960,2,340
+Fencing,Fencing,FEN,1960,8,340
+Field hockey,Field hockey,HOC,1960,1,340
+Football,Football,FBL,1960,1,340
+Gymnastics,Artistic,GAR,1960,14,340
+Modern Pentathlon,,MPN,1960,2,340
+Rowing,Rowing,ROW,1960,7,340
+Sailing,Sailing,SAL,1960,5,340
+Shooting,Shooting,SHO,1960,6,340
+Weightlifting,Weightlifting,WLF,1960,7,340
+Wrestling,Freestyle,WRF,1960,8,340
+Wrestling,Greco-Roman,WRG,1960,8,340
+Total events,Total events,Total events,1960,150,340
+Total disciplines,Total disciplines,Total disciplines,1960,23,340
+Total sports,Total sports,Total sports,1960,17,340
+Aquatics,Diving,DIV,1964,4,370
+Aquatics,Swimming,SWM,1964,18,370
+Aquatics,Water Polo,WPO,1964,1,370
+Athletics,Athletics,ATH,1964,36,370
+Basketball,Basketball,BKB,1964,1,370
+Boxing,Boxing,BOX,1964,10,370
+Canoeing,Sprint,CSP,1964,7,370
+Cycling,Road,CRD,1964,2,370
+Cycling,Track,CTR,1964,5,370
+Equestrian,Dressage,EDR,1964,2,370
+Equestrian,Eventing,EVE,1964,2,370
+Equestrian,Jumping,EJP,1964,2,370
+Fencing,Fencing,FEN,1964,8,370
+Field hockey,Field hockey,HOC,1964,1,370
+Football,Football,FBL,1964,1,370
+Gymnastics,Artistic,GAR,1964,14,370
+Judo,Judo,JUD,1964,4,370
+Modern Pentathlon,,MPN,1964,2,370
+Rowing,Rowing,ROW,1964,7,370
+Sailing,Sailing,SAL,1964,5,370
+Shooting,Shooting,SHO,1964,6,370
+Volleyball,Indoor,VVO,1964,2,370
+Weightlifting,Weightlifting,WLF,1964,7,370
+Wrestling,Freestyle,WRF,1964,8,370
+Wrestling,Greco-Roman,WRG,1964,8,370
+Total events,Total events,Total events,1964,163,370
+Total disciplines,Total disciplines,Total disciplines,1964,25,370
+Total sports,Total sports,Total sports,1964,19,370
+Aquatics,Diving,DIV,1968,4,386
+Aquatics,Swimming,SWM,1968,29,386
+Aquatics,Water Polo,WPO,1968,1,386
+Athletics,Athletics,ATH,1968,36,386
+Basketball,Basketball,BKB,1968,1,386
+Boxing,Boxing,BOX,1968,11,386
+Canoeing,Sprint,CSP,1968,7,386
+Cycling,Road,CRD,1968,2,386
+Cycling,Track,CTR,1968,5,386
+Equestrian,Dressage,EDR,1968,2,386
+Equestrian,Eventing,EVE,1968,2,386
+Equestrian,Jumping,EJP,1968,2,386
+Fencing,Fencing,FEN,1968,8,386
+Field hockey,Field hockey,HOC,1968,1,386
+Football,Football,FBL,1968,1,386
+Gymnastics,Artistic,GAR,1968,14,386
+Modern Pentathlon,,MPN,1968,2,386
+Rowing,Rowing,ROW,1968,7,386
+Sailing,Sailing,SAL,1968,5,386
+Shooting,Shooting,SHO,1968,7,386
+Volleyball,Indoor,VVO,1968,2,386
+Weightlifting,Weightlifting,WLF,1968,7,386
+Wrestling,Freestyle,WRF,1968,8,386
+Wrestling,Greco-Roman,WRG,1968,8,386
+Total events,Total events,Total events,1968,172,386
+Total disciplines,Total disciplines,Total disciplines,1968,24,386
+Total sports,Total sports,Total sports,1968,18,386
+Aquatics,Diving,DIV,1972,4,439
+Aquatics,Swimming,SWM,1972,29,439
+Aquatics,Water Polo,WPO,1972,1,439
+Archery,Archery,ARC,1972,2,439
+Athletics,Athletics,ATH,1972,38,439
+Basketball,Basketball,BKB,1972,1,439
+Boxing,Boxing,BOX,1972,11,439
+Canoeing,Sprint,CSP,1972,7,439
+Canoeing,Slalom,CSL,1972,4,439
+Cycling,Road,CRD,1972,2,439
+Cycling,Track,CTR,1972,5,439
+Equestrian,Dressage,EDR,1972,2,439
+Equestrian,Eventing,EVE,1972,2,439
+Equestrian,Jumping,EJP,1972,2,439
+Fencing,Fencing,FEN,1972,8,439
+Field hockey,Field hockey,HOC,1972,1,439
+Football,Football,FBL,1972,1,439
+Gymnastics,Artistic,GAR,1972,14,439
+Handball,Indoor,HBL,1972,1,439
+Judo,Judo,JUD,1972,6,439
+Modern Pentathlon,,MPN,1972,2,439
+Rowing,Rowing,ROW,1972,7,439
+Sailing,Sailing,SAL,1972,6,439
+Shooting,Shooting,SHO,1972,8,439
+Volleyball,Indoor,VVO,1972,2,439
+Weightlifting,Weightlifting,WLF,1972,9,439
+Wrestling,Freestyle,WRF,1972,10,439
+Wrestling,Greco-Roman,WRG,1972,10,439
+Total events,Total events,Total events,1972,195,439
+Total disciplines,Total disciplines,Total disciplines,1972,28,439
+Total sports,Total sports,Total sports,1972,21,439
